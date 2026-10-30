@@ -37,3 +37,6 @@ See `results/` and the README. Every committed CSV or JSON is under 5 MB.
 - Each download script saves the SHA-256 and the server's `Last-Modified` value next to the file.
 - `download_divvy_trips.py` keeps a file if its size matches the previous download, and records "kept (same size)" in the manifest.
 - The GBFS status poller (not yet running) writes a line to `data/raw/gbfs/poll_log.csv` for every poll, including failed polls.
+- Re-running `download_weather.py` overwrites the saved weather file. On 2026-10-30 a re-run returned the same
+  hourly values as the pinned file, but a different byte count and hash (1,688,512 bytes), because the API adds a
+  `generationtime_ms` field. The pinned file in the table above (1,688,511 bytes) is the reference.

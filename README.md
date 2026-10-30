@@ -238,7 +238,7 @@ Source: `results/c2_bootstrap_all_metrics_main.csv`, `results/c2_test_metrics_ma
 
 | Range | Nominal share | Share of test outcomes inside (after correction) | 95% interval | Interval score (95% interval) |
 |---|---|---|---|---|
-| 80% | 0.80 | **0.968** | 0.966 to 0.971 | 6.998 (6.853 to 7.150) |
+| 80% | 0.80 | **0.968** | 0.966 to 0.969 | 6.998 (6.853 to 7.150) |
 | 95% | 0.95 | 0.994 | 0.993 to 0.994 | 11.125 (10.882 to 11.378) |
 
 - The 80% ranges are too wide. They contain about 97% of outcomes instead of about 80%.
@@ -604,7 +604,7 @@ python3 src/c1_pipeline.py                    # crosswalk, monthly counts, ID ch
 python3 src/c1_crosswalk_gap.py               # July to September 2025 starts under the name and ID rules (check)
 python3 src/station_map.py                    # GBFS match and hand-check flags (results/station_map_300.csv)
 python3 src/c2_demand.py build                # station-hour arrays
-python3 src/c2_demand.py fit --variant main   # fit and freeze validation settings (about 30 minutes on the original run)
+python3 src/c2_demand.py fit --variant main   # fit and freeze validation settings (about 4 minutes on the 2026-10-30 re-run)
 python3 src/c2_demand.py score --variant main # test window (run once; this rewrites the frozen test files)
 python3 src/c2_frozen_checks.py               # bootstrap for every metric, mean checks, reliability (no refit)
 python3 src/c2_demand.py fit --variant R1     # robustness refits (R2, R3, R4 likewise)
@@ -616,15 +616,26 @@ Rscript figures/R/fig_c2_test.R               # test figure
 Rscript figures/R/fig_c2_reliability.R        # reliability figure
 ```
 
-**Memory and time.** The main fit ran on this machine (8.6 GB of memory). The file times show that the
-arrays were built at 00:56 and the fit log and predictions were written at 01:25 on 2026-10-30, so the
-main fit and the gradient-boosting step together took about 30 minutes, under load from other jobs. A
-later clean-clone re-run during review did not finish in more than 50 minutes under swapping, so the fit is
-not reproduced from the repository alone. The scoring and checks below it read only the saved
-predictions file `data/interim/c2_preds_main.npz` (gitignored). Its sha256 is in
-`results/c2_posthoc_provenance.csv`, and it must match to reproduce the test numbers. A machine with more
-memory is needed to refit. `src/c2_frozen_checks.py` and `src/c2_posthoc_checks.py` take a few minutes
-and read only the saved predictions.
+**Memory and time.** The original run was on an 8 GB machine, and its arrays and fit were written
+between 00:56 and 01:25 on 2026-10-30, under load from other jobs. A fresh clone re-run on 2026-10-30
+(steps above, run in order, with the raw files copied in and checked against their manifests) took
+about 4 minutes for `fit --variant main`, peak resident memory about 1.6 GB. Its predictions file
+(`data/interim/c2_preds_main.npz`, gitignored) is byte-identical to the original, with sha256
+`db3f0b005fc1b8588e8a88a6f3addeea4d8448fafd3708aef4466b439d0b87f7` as listed in
+`results/c2_posthoc_provenance.csv`. The rest of the chain also reproduced byte for byte: `score`, the frozen
+checks, the R1 to R4 fits and scores, R7, R8, the post-hoc checks, the C4 queueing run and the three R figures.
+The only differences were the `gbfs_retrieval_date` field in `results/station_gbfs_match.csv` (see below) and
+the `mtime` values in `results/c2_posthoc_provenance.csv`. Two steps need the network: the Divvy and weather
+downloads, and the GBFS station list in `src/station_set.py`.
+
+**Known reproduction caveats.**
+- `src/station_set.py` fetches the GBFS station list for the day it runs and saves it under that date. Its
+  counts were the same on 2026-10-30 as on 2026-10-29, but the `gbfs_retrieval_date` field changes.
+- `data/download_weather.py` always downloads again and overwrites the file. A new download has the same hourly
+  values, but a different file hash, because the API adds a `generationtime_ms` field. The pinned file above
+  is the reference for the checksum.
+- The Divvy download script skips files whose size matches the manifest. The re-download path for changed files
+  was not exercised in the re-run.
 
 ## 11. Figures
 
