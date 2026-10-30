@@ -26,11 +26,11 @@ deviation from the design is dated in its section 12.
 **Status of each question:**
 
 - Question 1 is answered for the locked test window (2025-07-01 to 2025-09-30). **The
-  demand rule fails.** The details are in section 5.
+  demand rule fails, and the interval rule fails.** The details are in section 5.
 - Question 2 is **not run**. It needs live inventory snapshots, which start to be collected
   on 2026-11-02 (DESIGN.md 5.3). No snapshots exist yet.
 - Question 3 is run only in a limited form. The model-based ranking exists, but it cannot be
-  checked against observed outcomes. Its results are not usable yet (section 6).
+  checked against observed outcomes, and its inputs are inconsistent (section 6).
 - Question 4 is **not run** in the observed form, and only a model-based count exists (section 6).
 
 ## 2. Data
@@ -80,9 +80,9 @@ requires. 746 rides that end before they start are also dropped.
    same hour, the federal holiday flag, the month, and the hour of the week (day of week
    times hour). Each hour also gets the ride count for the same station one week earlier.
 5. **Split the time in three, in order.** Training: 2021-01-08 to 2024-12-31 (the first
-   week is used only to build the one-week lag). Validation: 2025-01-01 to 2025-06-30. Test:
-   2025-07-01 to 2025-09-30. The test window is scored once. Validation is used only to pick
-   settings and interval correction.
+   week is used only to build the one-week lag; DESIGN.md section 12 records this). Validation:
+   2025-01-01 to 2025-06-30. Test: 2025-07-01 to 2025-09-30. The test window is scored once.
+   Validation is used only to pick settings and interval correction.
 6. **Primary model (negative binomial style).** A Poisson rate model fits the average number
    of starts for each station-hour, using one-hot columns for station, hour of week and month,
    plus the holiday flag, weather and the lag. The spread of the counts around that average
@@ -94,7 +94,7 @@ requires. 746 rides that end before they start are also dropped.
    trained on every fourth training hour and tested on the same window. The number of boosting
    rounds (100 or 300) is chosen on validation. It is included to test whether a more flexible
    model changes the conclusion. It is not the primary model.
-8. **Three baselines.**
+8. **Three baselines.** Each baseline uses only past data and makes no fitted weights.
    - B1: the count at the same station one week earlier.
    - B2: the station's average count for the same hour of the week over 2021 to 2024.
    - B3: the citywide average for the same hour of the week, split across stations by each
@@ -105,9 +105,13 @@ requires. 746 rides that end before they start are also dropped.
 10. **Scoring on the test window.** Mean absolute error (MAE), Poisson deviance, the
     interval score, and the share of test outcomes inside each range. Confidence intervals
     come from a block bootstrap that resamples whole days (2,000 times). A second bootstrap
-    resamples whole weeks.
+    resamples whole weeks (R7).
+11. **Reliability check.** For several nominal levels (10% to 95%), the share of outcomes that
+    fall inside the model's range at that level is computed on the test and validation windows.
+    A well-calibrated model gives shares equal to the nominal levels.
 
 Code: `src/c1_pipeline.py` (steps 1 to 3), `src/c2_demand.py` (steps 4 to 10),
+`src/c2_frozen_checks.py` (bootstrap for every metric, reliability, mean checks; sections 5.1 to 5.4),
 `src/c4_queueing.py` (section 6).
 
 ## 4. The locked decision rules (DESIGN.md 5.7)
@@ -120,56 +124,99 @@ Code: `src/c1_pipeline.py` (steps 1 to 3), `src/c2_demand.py` (steps 4 to 10),
 ## 5. Results: demand (Phase A, locked test window)
 
 Test window: 2025-07-01 to 2025-09-30. 297 stations, 92 days, 655,776 station-hours.
+Intervals are 95% day-block bootstrap intervals (2,000 resamples of whole days).
 
-### 5.1 Main comparison
+### 5.1 Main comparison (test window)
 
-| Model | MAE (rides per station-hour) | 95% bootstrap interval (days) | Mean Poisson deviance |
-|---|---|---|---|
-| **NB (primary)** | **1.485** | 1.451 to 1.521 | 1.772 |
-| GBM (secondary) | 1.462 | 1.426 to 1.499 | 1.757 |
-| B1: same hour last week | 1.600 | - | 4.115 |
-| **B2: station x hour-of-week mean (best baseline on MAE)** | **1.330** | 1.297 to 1.363 | 1.778 |
-| B3: citywide profile x station share | 1.433 | - | 2.047 |
+| Model | MAE (rides per station-hour) | 95% interval (MAE) | Mean Poisson deviance | 95% interval (deviance) |
+|---|---|---|---|---|
+| **NB (primary)** | **1.485** | 1.451 to 1.521 | 1.772 | 1.718 to 1.834 |
+| GBM (secondary) | 1.462 | 1.426 to 1.499 | 1.757 | 1.703 to 1.816 |
+| B1: same hour last week | 1.600 | 1.557 to 1.643 | 4.115 | 3.936 to 4.286 |
+| **B2: station x hour-of-week mean (best baseline on MAE)** | **1.330** | 1.297 to 1.363 | 1.778 | 1.713 to 1.849 |
+| B3: citywide profile x station share | 1.433 | 1.401 to 1.465 | 2.047 | 1.983 to 2.116 |
 
 - **MAE ratio, primary model to best baseline: 1.116** (95% interval 1.099 to 1.134). The
   primary model is 11.6% worse on MAE, not 5% better. **The MAE rule fails.**
 - The secondary model is also worse than B2 on MAE (1.462 against 1.330). It is slightly better
-  than B2 on Poisson deviance (1.757 against 1.778, about 1% lower).
+  than the primary model on MAE and on deviance, and its deviance is 1% below B2 (1.757 against
+  1.778). Its intervals overlap the primary model's on both measures.
 - The primary model is essentially tied with B2 on Poisson deviance (1.772 against 1.778).
 
-### 5.2 Intervals
+Source: `results/c2_bootstrap_all_metrics_main.csv`, `results/c2_test_metrics_main.csv`.
 
-| Range | Nominal share | Share of test outcomes inside (after correction) | Interval score |
-|---|---|---|---|
-| 80% | 0.80 | **0.968** (95% interval 0.966 to 0.971) | 6.998 |
-| 95% | 0.95 | 0.994 | 11.125 |
+### 5.2 Intervals (test window)
+
+| Range | Nominal share | Share of test outcomes inside (after correction) | 95% interval | Interval score (95% interval) |
+|---|---|---|---|---|
+| 80% | 0.80 | **0.968** | 0.966 to 0.971 | 6.998 (6.853 to 7.150) |
+| 95% | 0.95 | 0.994 | 0.993 to 0.994 | 11.125 (10.882 to 11.378) |
 
 - The 80% ranges are too wide. They contain about 97% of outcomes instead of about 80%.
   **The coverage rule (75% to 85%) fails.**
-- The conformal correction computed on validation was zero (both the 80% and 95% correction
-  values were 0.000). The raw negative binomial ranges already covered 96% of validation
-  outcomes at the 80% level, so no correction was applied. With small counts (mean about one ride),
-  the lower bound of a central 80% range is often exactly zero, and a zero bound covers
-  the zero outcomes completely. A continuous shrinking step does not reduce coverage in
-  this situation. A method that works for counts (for example randomized intervals) is needed.
-  This is a limit of the method at this count level, not a fixed result.
+- **The whole reliability curve is above the diagonal, not only the 80% point**
+  (`results/c2_reliability_main.csv`, `figures/c2_reliability.png`). On the test window, a
+  nominal 50% range contains 85% of outcomes, a nominal 80% range contains 97%, and a nominal
+  90% range contains 99%. On validation the pattern is the same (nominal 50% gives 86%, nominal
+  80% gives 96%). Counts are discrete, and a central range on small counts can contain more
+  outcomes than its nominal share. That is one likely cause. It was not separated from the
+  other possible causes (the spread estimate is a single value for all station-hours).
+- **The conformal correction computed on validation was zero, and the code does not floor it.**
+  `conformal_q` in `src/c2_demand.py` returns the quantile of the scores
+  max(lower bound - outcome, outcome - upper bound) at the stated level, with no lower limit.
+  On validation, **65% of the 80% scores are exactly 0** (the outcome sits exactly on a bound,
+  for example 0 rides with a lower bound of 0), 31% are below 0 and 4% are above 0. The 80%
+  quantile therefore falls in the block of zeros, and the correction is 0. The 95% case is the
+  same (60% of scores exactly 0). Because the outcomes are whole numbers, the correction can
+  only move a bound by whole rides. A method that narrows count intervals in smaller steps
+  (for example randomized intervals) was not tried and is not part of the frozen protocol.
+- The 80% interval score is reported as the mean over station-hours, with 0.2 as the
+  significance level used in its penalty (the usual interval score at 80%).
 
 ### 5.3 Why the MAE rule fails (plain-English explanation)
 
-- Mean counts in the test window are 2.12 rides per station-hour. The primary model's
-  average prediction is 2.51 (18% too high). The validation window shows the same pattern
-  (predictions 13% too high). The primary model therefore tracks the level of demand less well
-  than the lag suggests.
-- B2 predicts an average of 1.57 rides, which is 26% **below** the test average. Its MAE is
-  still lower. MAE rewards predicting the typical (median) count, and with many zero-count
-  hours a lower prediction can score better on MAE even though it misses the total. The
-  Poisson deviance does not show this effect, and on deviance the primary model and B2 are
-  essentially tied. **The MAE rule should be read with that in mind.**
-- On the validation window (January to June 2025) the primary model's MAE was 0.909, better
-  than B2 (1.159) and B1 (0.972). The advantage reversed on the test window (section 5.1). This
-  instability between windows is the main finding of Phase A.
+- **The primary model predicts too many rides on average.** The test-window average is 2.116
+  rides per station-hour. The primary model's average prediction is 2.505, which is 18% too high.
+  On the validation window the same check gives 1.226 predicted against 1.083 observed (13% too high).
+  The gradient-boosting model shows the same level error (2.474 on test, 17% high).
+  The cause of this level error was not tested in this study.
+- **B2 predicts too few rides on average, and still has the lower MAE.** B2 predicts an average
+  of 1.573 rides on the test window, which is 26% below the test average. For count data with many
+  zero-count hours, a lower prediction can score better on MAE, because the MAE is smallest
+  when the prediction is the median count, and the median of a count with many zeros is below
+  its mean. The Poisson deviance does not show this effect, and on deviance the primary model
+  and B2 are essentially tied. This explanation is consistent with the numbers, but it was not
+  tested separately. **The MAE rule should be read with that in mind.**
+- **B1 (same hour last week) predicts the average correctly** (2.125 against 2.116), but it is
+  less accurate on MAE and much worse on deviance (4.115).
+- **The advantage reversed between windows.** On the validation window (January to June 2025)
+  the primary model's MAE was 0.909, better than B2 (1.159) and B1 (0.972). On the test window
+  it was worse than B2. This instability between windows is the main finding of Phase A.
 
-### 5.4 Robustness checks (DESIGN.md 6-C5)
+### 5.4 Validation window (January to June 2025): all five models
+
+The validation window was used only to choose settings and to check the interval correction.
+Its numbers are shown here for the comparison the design asks for. Source:
+`results/c2_validation_metrics_main.csv`, `results/c2_bootstrap_all_metrics_main.csv`.
+
+| Model | MAE | 95% interval (MAE) | Mean Poisson deviance | Average prediction vs observed (1.083) |
+|---|---|---|---|---|
+| **GBM (secondary)** | **0.882** | 0.831 to 0.936 | **1.252** | 1.236 (14% high) |
+| **NB (primary)** | 0.909 | 0.859 to 0.960 | 1.306 | 1.226 (13% high) |
+| B1: same hour last week | 0.972 | 0.916 to 1.030 | 3.348 | 1.011 (7% low) |
+| B2: station x hour-of-week mean | 1.159 | 1.136 to 1.183 | 1.701 | 1.574 (45% high) |
+| B3: citywide profile x share | 1.235 | 1.213 to 1.256 | 1.868 | 1.574 (45% high) |
+
+- **On validation, the gradient-boosting model was the best model on both MAE and deviance.**
+  The primary model was second. On validation, 300 boosting rounds were chosen over 100 for the
+  secondary model, and the interval correction was set (it came out at zero).
+- On the test window the order changed: GBM (1.462) and NB (1.485) were both worse than B2
+  (1.330) on MAE. GBM remained slightly better than NB on test MAE and deviance.
+- The validation coverage of the uncorrected 80% range was 0.960 (0.958 to 0.963), and of the
+  95% range was 0.992 (0.991 to 0.993). The validation window shows the same over-width as the
+  test window.
+
+### 5.5 Robustness checks (DESIGN.md 6-C5)
 
 All checks use the same test window and the same rule. "Best baseline" is B2 in every row.
 
@@ -180,7 +227,7 @@ All checks use the same test window and the same rule. "Best baseline" is B2 in 
 | R2 | no weather features | 1.449 | 1.330 | +9.0% (worse) | 1.741 | 0.961 | fail |
 | R3 | placebo weather (weather from 7 days earlier) | 1.445 | 1.330 | +8.7% (worse) | 1.738 | 0.961 | fail |
 | R4 | only the 148 lowest-volume stations (half of 297, rounded down) | 1.048 | 0.931 | +12.5% (worse) | 1.471 | 0.967 | fail |
-| R6 | GBM as the primary model | 1.462 (GBM) | 1.330 | +9.9% (worse) | 1.757 | not applicable | fail |
+| R6 | GBM as the primary model (the GBM result from the main run; no separate refit) | 1.462 (GBM) | 1.330 | +9.9% (worse) | 1.757 | not applicable | fail |
 | R7 | 80% interval checks; bootstrap over whole weeks | 1.485 | 1.330 | ratio 1.116 (95% interval 1.096 to 1.139) | - | 0.968 (0.964 to 0.971) | fail |
 | R8 | 292 stations, excluding the 5 matched only by coordinates | 1.489 | 1.335 | +11.5% (worse) | 1.767 | 0.967 | fail |
 | R5 | drop the repeated fall-back hour | not run | - | - | - | - | the test window (July to September 2025) has no clock change, so this check cannot change the result |
@@ -203,28 +250,42 @@ What the robustness checks say:
 
 `src/c4_queueing.py` computes a steady-state probability of "no bike" or "no dock" for each
 station-hour in the test window. It uses the forecast starts as the departure rate and the
-training average of ride ends (same station and hour of week) as the arrival rate. Capacity is
-the dock count from the 2026-10-29 station list.
+training average of ride **ends** (same station and hour of week) as the arrival rate. Capacity
+is the dock count from the 2026-10-29 station list.
 
 - 291 of 297 stations have a capacity. Six are excluded (`results/c4_run_info.json`).
-- **The results are not usable yet.** The forecast departure rate averages 2.51 rides per hour
-  and the arrival rate averages 1.57. Across the whole network, rides that leave a station
-  must arrive somewhere, so these two averages should be about equal. Their ratio is 1.60.
+- **The results are not usable yet.** Across the network, rides that leave a station must
+  arrive somewhere, so the average departure rate and the average arrival rate should be close
+  over a long period. Here the departure rate averages 2.511 rides per station-hour
+  (the NB forecast for July to September 2025), and the arrival rate averages 1.567 (the
+  training average of ends over all months from 2021 to 2024). Their ratio is 1.60.
   The steady-state formula then puts most station-hours near empty. The predicted share of
   station-hours that are empty or full is 0.44, and 251,903 of 642,528 station-hours (39%)
   have a predicted chance above 0.5. The sensitivity to capacity is negligible (0.439 at
   current capacity, 0.437 with 20% more docks). These numbers reflect the mismatch between the
   two rates, not the stations. They must not be read as capacity findings.
+- **Cause of the mismatch (partly checked).** The arrival rate averages all months of 2021 to
+  2024. The departure rate is a forecast for July to September 2025. The observed starts average
+  2.116 in the test window and 1.574 over the training months (2021-01-08 to 2024-12-31), so the
+  summer 2025 level is about 34% above the all-season training average. The validation window
+  (January to June 2025) averages 1.083. Part of the gap is seasonal, and part is the NB
+  over-prediction of about 18% (section 5.3). Whether the rest is a change in 2025 demand or
+  further seasonality was not separated here.
+- **The numbers that print as 1.57 are different values.** The B2 test-window average is
+  1.5734, the training average of starts is 1.5741, the training average of ends is 1.5637, and
+  the C4 arrival rate averages 1.5666 over the test hours (the ends, looked up by station and hour
+  of week). The C4 code reads ends (`Ye`), not starts, so there is no column mix-up.
 - **Simulation check (code test only, not a result).** A simulated birth-death chain with four
-  settings agrees with the closed-form probabilities to within 0.01 (`results/c4_simulation_check.csv`).
-  This confirms the formula is coded correctly. It does not validate the forecast.
+  settings agrees with the closed-form probabilities to within 0.01 in absolute terms
+  (`results/c4_simulation_check.csv`). This confirms the formula is coded correctly. It does not
+  validate the forecast. The relative error is larger for very small probabilities.
 - **Pass rule not run.** The queueing rule in DESIGN.md 5.7 (Spearman correlation with observed
   empty or full frequency above 0.3, and a predicted-to-observed ratio between 0.5 and 2.0)
   needs the Phase B inventory data, which does not exist yet.
 - **Truck counts (C6, model-based only).** The daily counts of station-hours with predicted
-  chance above 0.5 range from 1,673 to 3,544 per day. These are not rebalancing estimates,
-  because the underlying rates are inconsistent (above). They are reported only to show what
-  the current model produces.
+  chance above 0.5 range from 1,673 to 3,544 per day (`results/c4_daily_flags_test.csv`). These
+  are not rebalancing estimates, because the underlying rates are inconsistent (above). They are
+  reported only to show what the current model produces.
 
 ## 7. Failure report and rule table (DESIGN.md 5.7 and section 7)
 
@@ -247,10 +308,13 @@ the dock count from the 2026-10-29 station list.
 - A first full-data fit of the secondary model (gradient boosting on all training hours)
   was stopped after about 15 minutes, when the machine was swapping memory under heavy load
   from other jobs and the run was too slow to finish. The secondary model was then retrained on
-  every fourth training hour. This change is logged in
-  DESIGN.md section 12, before any test result.
-- R4 uses 148 stations, not 150, because the design rule "bottom half" rounds down from 297.
-  DESIGN.md section 12 should say so (it did not specify the rounding).
+  every fourth training hour. This change is logged in DESIGN.md section 12, before any test result.
+- R4 uses 148 stations, not 150. The design rule "bottom half" rounds down from 297, and this
+  rounding is logged in DESIGN.md section 12. A code comment that said 150 was corrected to 148;
+  no computed result changed.
+- The bootstrap intervals for B1, B3, all Poisson deviances and the interval scores were not in
+  the first scoring run. They were added afterwards from the frozen predictions, with no model or
+  setting changed (`src/c2_frozen_checks.py`; logged in DESIGN.md section 12).
 
 **Stations excluded**
 
@@ -288,16 +352,20 @@ the dock count from the 2026-10-29 station list.
 - **Calendar handling.** Trip files give clock times with no time zone. The spring-forward
   hour is excluded and the fall-back hour is combined. A UTC-based treatment is not possible
   from these files.
+- **Level error.** The cause of the 13% to 18% over-prediction of the average in both windows was
+  not tested (section 5.3).
 
 ## 9. What did not work
 
 - **The primary demand model did not beat a simple baseline on the locked test window.**
   It beat the baselines on validation and lost on test. Any claim that the model forecasts
   demand better than a station-by-hour-of-week average is not supported by this study.
+- **The secondary model did not change the conclusion.** It was the best model on validation,
+  but on test it was also worse than B2 on MAE.
 - **Weather features did not add skill.** The placebo series did as well as, or better than,
   the real weather.
-- **The interval rule failed.** The 80% ranges were too wide, and the conformal step could not
-  narrow them with counts this small.
+- **The interval rule failed.** The 80% ranges were too wide across the whole reliability curve,
+  and the conformal step could not narrow them: its correction was zero because most scores tie at zero.
 - **The queueing results are not usable.** The arrival and departure rates are inconsistent,
   so the probabilities mostly reflect that inconsistency.
 - **The first full secondary-model fit was too slow under memory pressure** and was redone on a subsample.
@@ -313,17 +381,22 @@ python3 src/c1_pipeline.py                    # crosswalk and hourly counts
 python3 src/c2_demand.py build                # station-hour arrays
 python3 src/c2_demand.py fit --variant main   # fit and freeze validation settings
 python3 src/c2_demand.py score --variant main # test window (run once)
+python3 src/c2_frozen_checks.py               # bootstrap for every metric, mean checks, reliability (no refit)
 python3 src/c4_queueing.py                    # queueing ranking (not validated)
 Rscript figures/R/fig_c2_test.R               # figures
+Rscript figures/R/fig_c2_reliability.R        # reliability figure
 ```
 
 A full run of the main variant took about 15 minutes on this machine (8.6 GB of memory, under
-heavy load from other jobs). Memory use was not measured in detail.
+heavy load from other jobs). Memory use was not measured in detail. `src/c2_frozen_checks.py`
+takes a few minutes, and it reads only the saved predictions.
 
 ## 11. Figures
 
-- `figures/c2_test_mae.png`: MAE by model on the test window, with bootstrap intervals.
+- `figures/c2_test_mae.png`: MAE by model on the test window, with bootstrap intervals for NB and B2.
 - `figures/c2_coverage_by_hour.png`: share of test outcomes inside the 80% range, by hour of day.
+- `figures/c2_reliability.png`: nominal interval level against the share of outcomes inside it, on the
+  test and validation windows, with bootstrap intervals.
 - `figures/data_monthly_rides.png`: rides per monthly file and the blank-station share (data check).
 
 ## 12. Status summary
@@ -331,7 +404,7 @@ heavy load from other jobs). Memory use was not measured in detail.
 | Phase | Status |
 |---|---|
 | C1 data pipeline and crosswalk | done |
-| C2 demand (Phase A) | done; locked test window scored; rules fail |
+| C2 demand (Phase A) | done; locked test window scored once; rules fail; bootstrap for all metrics, validation table and reliability added from frozen predictions |
 | C3 event models (Phase B) | not started; collection starts 2026-11-02 |
 | C4 queueing | steady-state ranking run; not usable; pass rule not run |
 | C5 robustness R1 to R8 | run (R5 not applicable to this window) |

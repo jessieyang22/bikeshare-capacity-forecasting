@@ -1,0 +1,9 @@
+item,value
+validation raw coverage 80%,0.9603092092154952
+validation raw coverage 95%,0.9916262944123869
+validation 80% conformal scores exactly 0 (share),0.6498145938624871
+validation 80% conformal scores below 0 (share),0.31049461535300815
+validation 80% conformal scores above 0 (share),0.039690790784504805
+conformal 80% quantile as computed (no floor in code),0.0
+validation 95% conformal scores exactly 0 (share),0.6046286799222558
+conformal 95% quantile as computed (no floor in code),0.0

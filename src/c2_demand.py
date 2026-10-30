@@ -38,7 +38,7 @@ Variants (DESIGN.md section 6-C5):
   R1    training starts 2022-01-01
   R2    no weather features
   R3    placebo weather: weather values taken from 7 days earlier
-  R4    only the 150 lowest-volume stations of the 297 (volume from training years only)
+  R4    only the 148 lowest-volume stations of the 297 (half, rounded down; volume from training years only)
   R7    same as main, bootstrap over 7-day blocks instead of single days (score only)
   R8    same as main, scored on the stations that were not matched by coordinates (score only)
 
@@ -330,7 +330,7 @@ def fit(variant):
     if variant == "R4":
         vol = A["Ys"][H_tr_all].sum(axis=0)
         order = np.argsort(vol)  # ascending
-        sub = np.sort(order[: S_all // 2])  # bottom 150 of 297 by training volume
+        sub = np.sort(order[: S_all // 2])  # bottom 148 of 297 by training volume (floor of 297 / 2)
     else:
         sub = np.arange(S_all)
     S = len(sub)
