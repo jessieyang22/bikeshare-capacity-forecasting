@@ -1,0 +1,9 @@
+variant=main stations used=297 train_hours=34892
+NB spread alpha (moments, train) = 1.01198
+GBM max_iter=100 validation mean Poisson deviance=1.2627
+GBM max_iter=300 validation mean Poisson deviance=1.2518
+fit done variant=main alpha=1.01198 cqr_q80=0.000 cqr_q95=0.000
+
+real	15m1.080s
+user	7m2.353s
+sys	10m7.711s

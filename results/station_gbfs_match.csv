@@ -1,0 +1,16 @@
+item,value
+training_rides_2021_2024,22843225
+training_rides_blank_start_id,3473669
+distinct_start_ids,1832
+distinct_start_names,2280
+ids_with_more_than_one_name,463
+names_with_more_than_one_id,93
+ids_excluded_by_name_rule,5
+top_n,300
+top_n_starts_total,16709874
+top_n_min_starts,21430
+top_n_with_name_exact_in_gbfs_today,276
+top_n_with_id_in_gbfs_today,0
+top_n_with_short_name_match_today,0
+gbfs_retrieval_date,2026-10-29
+gbfs_station_count,2077

@@ -1,0 +1,9 @@
+item,value
+gbfs_station_information_file,station_information_2026-10-29.json
+gbfs_stations,2077
+gbfs_names_shared_by_several_stations,0
+analysis_stations,300
+method_name_exact,276
+method_nearest_within_150m,18
+method_unmatched,6
+needs_hand_check,24

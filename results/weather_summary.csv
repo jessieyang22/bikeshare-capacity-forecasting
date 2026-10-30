@@ -1,0 +1,14 @@
+item,value
+file,open_meteo_chicago_hourly_2021-01-01_2026-09-30.json
+gmt_hours_in_file,50376
+first_hour_gmt,2021-01-01T00:00
+last_hour_gmt,2026-09-30T23:00
+first_hour_chicago,2020-12-31T18:00:00-06:00
+last_hour_chicago,2026-09-30T18:00:00-05:00
+chicago_days,2100
+chicago_days_with_24_hours,2087
+chicago_days_with_23_hours,6
+chicago_days_with_25_hours,5
+missing_temperature_2m,0
+missing_precipitation,0
+missing_wind_speed_10m,0

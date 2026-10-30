@@ -1,0 +1,15 @@
+# Raw and intermediate data are never committed (Divvy license, size).
+data/raw/
+data/interim/
+# Compressed and binary data files
+*.zip
+*.csv.gz
+*.parquet
+*.feather
+# Python and R housekeeping
+__pycache__/
+*.pyc
+.Rhistory
+.Rdata
+.Rproj.user/
+.venv/

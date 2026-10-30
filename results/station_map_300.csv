@@ -1,0 +1,301 @@
+rank,legacy_station_id,legacy_name,starts_2021_2024,mean_start_lat,mean_start_lng,gbfs_station_id,gbfs_name,gbfs_short_name,gbfs_capacity,distance_m,name_similarity,match_method,needs_hand_check
+1,13022,Streeter Dr & Grand Ave,287221,41.892276,-87.612067,a3a41526-a135-11e9-9cda-0a87ae2ba916,Navy Pier,CHI01747,71,2.0,0.125,nearest_within_150m,1
+2,13300,DuSable Lake Shore Dr & Monroe St,171685,41.880984,-87.61676,a3a4d588-a135-11e9-9cda-0a87ae2ba916,DuSable Lake Shore Dr & Monroe St,CHI00374,39,3.2,1.0,name_exact,0
+3,LF-005,DuSable Lake Shore Dr & North Blvd,163602,41.911716,-87.626818,a3a9892f-a135-11e9-9cda-0a87ae2ba916,DuSable Lake Shore Dr & North Blvd,CHI00525,39,1.3,1.0,name_exact,0
+4,13042,Michigan Ave & Oak St,161026,41.900971,-87.62377,a3a4f46b-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Oak St,CHI00252,23,1.3,1.0,name_exact,0
+5,TA1307000039,Clark St & Elm St,147603,41.902925,-87.631391,a3a734ce-a135-11e9-9cda-0a87ae2ba916,Clark St & Elm St,CHI00281,39,9.0,1.0,name_exact,0
+6,TA1308000050,Wells St & Concord Ln,146817,41.912099,-87.634719,a3a9f256-a135-11e9-9cda-0a87ae2ba916,Wells St & Concord Ln,CHI00396,19,6.5,1.0,name_exact,0
+7,KA1503000043,Kingsbury St & Kinzie St,141931,41.88918,-87.638509,2161159315996441640,Kingsbury St & Kinzie St 2,CHI02181,32,10.1,0.96,nearest_within_150m,1
+8,13008,Millennium Park,140553,41.881065,-87.624097,a3a50ec8-a135-11e9-9cda-0a87ae2ba916,Millennium Park,CHI01742,47,3.9,1.0,name_exact,0
+9,KA1504000135,Wells St & Elm St,130106,41.903182,-87.63442,a3a7537c-a135-11e9-9cda-0a87ae2ba916,Wells St & Elm St,CHI00540,23,9.1,1.0,name_exact,0
+10,TA1308000001,Theater on the Lake,129563,41.926268,-87.630874,a3a739e4-a135-11e9-9cda-0a87ae2ba916,Theater on the Lake,CHI00420,31,3.5,1.0,name_exact,0
+11,13146,Clark St & Armitage Ave,113818,41.918301,-87.636303,a3a523a6-a135-11e9-9cda-0a87ae2ba916,Clark St & Armitage Ave,CHI00474,31,1.8,1.0,name_exact,0
+12,WL-012,Clinton St & Washington Blvd,113551,41.883387,-87.64123,a3a513e9-a135-11e9-9cda-0a87ae2ba916,Clinton St & Washington Blvd,CHI00509,15,64.2,1.0,name_exact,0
+13,13137,Broadway & Barry Ave,113270,41.937608,-87.644102,a3aa2abb-a135-11e9-9cda-0a87ae2ba916,Broadway & Barry Ave,CHI00390,19,2.8,1.0,name_exact,0
+14,TA1307000117,Wabash Ave & Grand Ave,112058,41.891446,-87.626761,a3a79fdc-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & Grand Ave,CHI00313,42,2.3,1.0,name_exact,0
+15,13179,Clark St & Lincoln Ave,110951,41.915701,-87.634611,a3a60f7e-a135-11e9-9cda-0a87ae2ba916,Clark St & Lincoln Ave,CHI00413,24,1.7,1.0,name_exact,0
+16,TA1305000032,Clinton St & Madison St,110793,41.882423,-87.641164,a3a4daa1-a135-11e9-9cda-0a87ae2ba916,Clinton St & Madison St,CHI00233,27,84.8,1.0,name_exact,0
+17,13045,Dearborn St & Erie St,110071,41.894037,-87.629323,2214937939270373542,Dearborn St & Erie St,CHI02327,42,9.4,1.0,name_exact,0
+18,SL-005,Indiana Ave & Roosevelt Rd,109270,41.867907,-87.623045,a3a945c0-a135-11e9-9cda-0a87ae2ba916,Indiana Ave & Roosevelt Rd,CHI00450,39,2.2,1.0,name_exact,0
+19,TA1306000012,Wells St & Huron St,107163,41.894744,-87.634395,2074213565581244760,Wells St & Huron St,CHI00294,28,6.0,1.0,name_exact,0
+20,TA1307000134,Wilton Ave & Belmont Ave,107156,41.940171,-87.652986,a3a593fc-a135-11e9-9cda-0a87ae2ba916,Wilton Ave & Belmont Ave,CHI00353,27,7.6,1.0,name_exact,0
+21,15544,Shedd Aquarium,102098,41.86724,-87.615396,a3a37378-a135-11e9-9cda-0a87ae2ba916,Shedd Aquarium,CHI00533,55,3.7,1.0,name_exact,0
+22,TA1307000151,Wells St & Hubbard St,97173,41.889944,-87.634288,a3a7e19b-a135-11e9-9cda-0a87ae2ba916,Wells St & Hubbard St,CHI00332,42,4.6,1.0,name_exact,0
+23,13001,Michigan Ave & Washington St,96755,41.883973,-87.624601,a3a43f48-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Washington St,CHI01677,43,6.9,1.0,name_exact,0
+24,13430,LaSalle St & Illinois St,96060,41.89078,-87.631697,a3a74e60-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Illinois St,CHI00358,31,2.0,1.0,name_exact,0
+25,TA1305000014,Clark St & Wrightwood Ave,95522,41.929555,-87.643137,a3aafccb-a135-11e9-9cda-0a87ae2ba916,Clark St & Wrightwood Ave,CHI00287,15,1.9,1.0,name_exact,0
+26,KA1503000071,University Ave & 57th St,94412,41.791484,-87.599882,a3ad8072-a135-11e9-9cda-0a87ae2ba916,University Ave & 57th St,CHI00551,48,1.8,1.0,name_exact,0
+27,13016,St. Clair St & Erie St,93952,41.894327,-87.622789,2162605010317203902,St. Clair St & Erie St 2,CHI02182,30,16.4,0.957,nearest_within_150m,1
+28,TA1306000003,Desplaines St & Kinzie St,93782,41.888673,-87.644439,a3a482fb-a135-11e9-9cda-0a87ae2ba916,Desplaines St & Kinzie St,CHI00517,27,4.9,1.0,name_exact,0
+29,TA1306000013,New St & Illinois St,92491,41.890816,-87.618541,a3a3e67b-a135-11e9-9cda-0a87ae2ba916,New St & Illinois St,CHI00279,31,7.2,1.0,name_exact,0
+30,13061,Ashland Ave & Division St,92269,41.903402,-87.667803,,,,,,,unmatched,1
+31,TA1305000011,Michigan Ave & Lake St,91470,41.885993,-87.624327,a3a46e71-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Lake St,CHI00553,35,6.7,1.0,name_exact,0
+32,KA1503000014,Ellis Ave & 60th St,90276,41.785104,-87.60108,a3ad8fd9-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 60th St,CHI00765,19,1.0,1.0,name_exact,0
+33,TA1307000128,Dearborn Pkwy & Delaware Pl,89786,41.898955,-87.629917,a3a60a65-a135-11e9-9cda-0a87ae2ba916,Dearborn Pkwy & Delaware Pl,CHI00306,30,1.6,1.0,name_exact,0
+34,TA1307000120,Green St & Madison St,89726,41.881875,-87.649001,a3a79adb-a135-11e9-9cda-0a87ae2ba916,Green St & Madison St,CHI00347,27,21.8,1.0,name_exact,0
+35,13193,Larrabee St & Webster Ave,89404,41.921818,-87.64411,a3a62025-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Webster Ave,CHI00454,19,2.5,1.0,name_exact,0
+36,TA1306000016,Sheffield Ave & Fullerton Ave,89201,41.925581,-87.653707,a3a4ac3f-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Fullerton Ave,CHI00225,28,5.7,1.0,name_exact,0
+37,TA1309000039,DuSable Lake Shore Dr & Diversey Pkwy,87780,41.932574,-87.63643,a3aac4f9-a135-11e9-9cda-0a87ae2ba916,DuSable Lake Shore Dr & Diversey Pkwy,CHI00493,23,1.5,1.0,name_exact,0
+38,TA1305000002,Wabash Ave & Roosevelt Rd,87579,41.867198,-87.625977,a3a49288-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & Roosevelt Rd,CHI00524,23,3.4,1.0,name_exact,0
+39,TA1309000058,Lincoln Ave & Fullerton Ave,87290,41.924613,-87.647121,a3a5c96f-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Fullerton Ave,CHI00494,16,79.2,1.0,name_exact,0
+40,632,Clark St & Newport St,86984,41.944506,-87.654706,2064974399404579678,Clark St & Newport St,CHI00674,16,4.5,1.0,name_exact,0
+41,KA1503000064,Dusable Harbor,86795,41.886971,-87.612826,a3a38363-a135-11e9-9cda-0a87ae2ba916,Dusable Harbor,CHI00531,39,1.3,1.0,name_exact,0
+42,TA1306000029,McClurg Ct & Ohio St,86244,41.892592,-87.616617,a3a53d70-a135-11e9-9cda-0a87ae2ba916,McClurg Ct & Ohio St,CHI00330,19,55.6,1.0,name_exact,0
+43,13325,Broadway & Waveland Ave,85957,41.949066,-87.648625,a3aa4017-a135-11e9-9cda-0a87ae2ba916,Broadway & Waveland Ave,CHI00496,16,1.3,1.0,name_exact,0
+44,13263,Columbus Dr & Randolph St,85774,41.884667,-87.619546,a3a78bc0-a135-11e9-9cda-0a87ae2ba916,Columbus Dr & Randolph St,CHI00345,55,7.1,1.0,name_exact,0
+45,TA1307000142,Clark St & Drummond Pl,85722,41.931245,-87.644311,a3a80a1e-a135-11e9-9cda-0a87ae2ba916,Clark St & Drummond Pl,CHI00385,23,2.1,1.0,name_exact,0
+46,TA1309000019,Lakeview Ave & Fullerton Pkwy,85643,41.925872,-87.638972,a3aa6e51-a135-11e9-9cda-0a87ae2ba916,Lakeview Ave & Fullerton Pkwy,CHI00469,19,1.5,1.0,name_exact,0
+47,13011,Canal St & Adams St,85249,41.879315,-87.639951,a3a77c8d-a135-11e9-9cda-0a87ae2ba916,Canal St & Adams St,CHI01743,47,7.8,1.0,name_exact,0
+48,13278,Broadway & Cornelia Ave,85015,41.945519,-87.646454,a3aa3adf-a135-11e9-9cda-0a87ae2ba916,Broadway & Cornelia Ave,CHI00430,24,1.7,1.0,name_exact,0
+49,TA1308000049,Wells St & Evergreen Ave,84273,41.906715,-87.634931,a3a9fc75-a135-11e9-9cda-0a87ae2ba916,Wells St & Evergreen Ave,CHI00393,19,8.4,1.0,name_exact,0
+50,TA1309000025,Halsted St & Roscoe St,83790,41.943666,-87.648944,2057127898206728832,Halsted St & Roscoe St,CHI00473,24,0.7,1.0,name_exact,0
+51,TA1305000041,Damen Ave & Pierce Ave,83348,41.909393,-87.67769,2100635943484261050,Damen Ave & Pierce Ave,CHI02057,24,6.8,1.0,name_exact,0
+52,TA1309000049,DuSable Lake Shore Dr & Belmont Ave,82964,41.940757,-87.639188,a3aade4c-a135-11e9-9cda-0a87ae2ba916,DuSable Lake Shore Dr & Belmont Ave,CHI00480,19,2.1,1.0,name_exact,0
+53,331,Halsted St & Clybourn Ave,82350,41.909646,-87.64813,a3aacf29-a135-11e9-9cda-0a87ae2ba916,Halsted St & Clybourn Ave,CHI01161,28,2.5,1.0,name_exact,0
+54,638,Clinton St & Jackson Blvd,81575,41.878287,-87.641026,a3b41f78-a135-11e9-9cda-0a87ae2ba916,Clinton St & Jackson Blvd,CHI01091,31,4.9,1.0,name_exact,0
+55,TA1305000003,Fairbanks Ct & Grand Ave,80999,41.891871,-87.620614,a3a3dc37-a135-11e9-9cda-0a87ae2ba916,Fairbanks Ct & Grand Ave,CHI00605,15,3.9,1.0,name_exact,0
+56,TA1307000150,Pine Grove Ave & Waveland Ave,80059,41.949426,-87.646457,a3a845b0-a135-11e9-9cda-0a87ae2ba916,Pine Grove Ave & Waveland Ave,CHI00354,23,5.2,1.0,name_exact,0
+57,TA1308000012,Montrose Harbor,79763,41.963966,-87.638192,a3a8999a-a135-11e9-9cda-0a87ae2ba916,Montrose Harbor,CHI00427,31,2.0,1.0,name_exact,0
+58,TA1309000024,Clark St & Schiller St,79408,41.907992,-87.631531,a3aa2ff4-a135-11e9-9cda-0a87ae2ba916,Clark St & Schiller St,CHI00462,19,2.5,1.0,name_exact,0
+59,TA1306000009,Larrabee St & Kingsbury St,79337,41.897718,-87.643007,a3a4591a-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Kingsbury St 1,CHI00245,43,11.4,0.963,nearest_within_150m,1
+60,13332,Loomis St & Lexington St,79101,41.872209,-87.661425,a3aa9732-a135-11e9-9cda-0a87ae2ba916,Loomis St & Lexington St,CHI00238,20,5.5,1.0,name_exact,0
+61,TA1307000126,Sheffield Ave & Waveland Ave,79069,41.949327,-87.654499,a3a58495-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Waveland Ave,CHI00310,27,8.3,1.0,name_exact,0
+62,13265,Kingsbury St & Erie St,78724,41.893917,-87.641735,a3a4cb42-a135-11e9-9cda-0a87ae2ba916,Kingsbury St & Erie St,CHI02028,23,0.3,1.0,name_exact,0
+63,TA1305000022,Orleans St & Merchandise Mart Plaza,77541,41.888129,-87.636604,a3a5428e-a135-11e9-9cda-0a87ae2ba916,Orleans St & Merchandise Mart Plaza,CHI00367,35,21.7,1.0,name_exact,0
+64,TA1307000041,DuSable Lake Shore Dr & Wellington Ave,77303,41.936689,-87.636833,a3a6d371-a135-11e9-9cda-0a87ae2ba916,DuSable Lake Shore Dr & Wellington Ave,CHI00255,15,0.3,1.0,name_exact,0
+65,13071,Southport Ave & Roscoe St,76756,41.943715,-87.664005,a3a83698-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Roscoe St,CHI00234,19,2.9,1.0,name_exact,0
+66,TA1309000061,Halsted St & Wrightwood Ave,76283,41.929137,-87.6491,a3ac2671-a135-11e9-9cda-0a87ae2ba916,Halsted St & Wrightwood Ave,CHI00504,15,2.0,1.0,name_exact,0
+67,623,Michigan Ave & 8th St,75699,41.872679,-87.623993,a3b36d8a-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & 8th St,CHI01163,43,10.5,1.0,name_exact,0
+68,13235,Southport Ave & Waveland Ave,75694,41.94811,-87.663998,a3a82c6c-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Waveland Ave,CHI00336,24,14.2,1.0,name_exact,0
+69,TA1306000010,Daley Center Plaza,75111,41.884192,-87.629615,a3a4ea00-a135-11e9-9cda-0a87ae2ba916,Daley Center Plaza,CHI00253,60,5.6,1.0,name_exact,0
+70,13021,Clinton St & Lake St,74982,41.88559,-87.641858,a3a4a71e-a135-11e9-9cda-0a87ae2ba916,Clinton St & Lake St,CHI01746,23,6.0,1.0,name_exact,0
+71,TA1305000006,Dearborn St & Monroe St,74493,41.881174,-87.629609,a3a45e3b-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Madison St,CHI00405,19,98.6,0.851,nearest_within_150m,1
+72,13341,Canal St & Madison St,73379,41.882239,-87.639792,a3a72aad-a135-11e9-9cda-0a87ae2ba916,Canal St & Madison St,CHI00498,43,19.0,1.0,name_exact,0
+73,21544,State St & Chicago Ave,73098,41.896629,-87.62862,1ce9b7b2-6ef1-4e3b-abd4-85dedaf0ee65,State St & Chicago Ave,CHI01772,30,3.7,1.0,name_exact,0
+74,SL-008,Federal St & Polk St,73044,41.872095,-87.62957,a3a434ce-a135-11e9-9cda-0a87ae2ba916,Federal St & Polk St,CHI01775,30,2.9,1.0,name_exact,0
+75,TA1305000029,State St & Randolph St,72607,41.884628,-87.627883,a3a44476-a135-11e9-9cda-0a87ae2ba916,State St & Randolph St,CHI00251,42,4.2,1.0,name_exact,0
+76,KA1504000076,Ellis Ave & 55th St,71768,41.794303,-87.601448,a3ad711d-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 55th St,CHI00583,30,0.3,1.0,name_exact,0
+77,KA1504000133,Rush St & Cedar St,70588,41.902338,-87.627747,a3a72012-a135-11e9-9cda-0a87ae2ba916,Rush St & Cedar St,CHI00537,16,5.7,1.0,name_exact,0
+78,TA1307000052,Sheffield Ave & Wellington Ave,68904,41.936267,-87.652639,a3a589b9-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Wellington Ave,CHI00274,23,2.5,1.0,name_exact,0
+79,KA1503000041,McClurg Ct & Erie St,68891,41.894511,-87.617987,,,,,,,unmatched,1
+80,TA1309000033,Sheffield Ave & Webster Ave,68807,41.921603,-87.653812,a3aabad8-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Webster Ave,CHI00507,19,7.0,1.0,name_exact,0
+81,13063,Sheridan Rd & Irving Park Rd,68712,41.954232,-87.654418,a3a86c05-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Irving Park Rd,CHI00304,31,1.8,1.0,name_exact,0
+82,TA1305000025,Franklin St & Jackson Blvd,68682,41.877734,-87.635293,a3a41af5-a135-11e9-9cda-0a87ae2ba916,Franklin St & Jackson Blvd,CHI02050,39,3.7,1.0,name_exact,0
+83,13158,Peoria St & Jackson Blvd,68143,41.877652,-87.649568,a3a5f0b8-a135-11e9-9cda-0a87ae2ba916,Peoria St & Jackson Blvd,CHI00402,30,4.3,1.0,name_exact,0
+84,TA1307000136,Clark St & Wellington Ave,68118,41.936493,-87.64756,a3a6ce53-a135-11e9-9cda-0a87ae2ba916,Clark St & Wellington Ave,CHI00377,15,1.8,1.0,name_exact,0
+85,KA1503000012,Clark St & Lake St,67685,41.885992,-87.630921,a3a42574-a135-11e9-9cda-0a87ae2ba916,Clark St & Lake St,CHI00761,24,4.9,1.0,name_exact,0
+86,13050,State St & Kinzie St,67381,41.889193,-87.627383,a3a453fa-a135-11e9-9cda-0a87ae2ba916,State St & Kinzie St,CHI00288,32,32.5,1.0,name_exact,0
+87,TA1306000014,Wilton Ave & Diversey Pkwy,67329,41.932417,-87.652703,d53ae727-5265-4b8e-a6ca-2a36dc0345c4,Wilton Ave & Diversey Pkwy,CHI02052,48,0.2,1.0,name_exact,0
+88,TA1309000023,Sheffield Ave & Wrightwood Ave,67068,41.9287,-87.653832,a3aa35a4-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Wrightwood Ave,CHI00465,36,1.4,1.0,name_exact,0
+89,13033,Milwaukee Ave & Grand Ave,66689,41.891592,-87.648342,a3a4ef26-a135-11e9-9cda-0a87ae2ba916,Milwaukee Ave & Grand Ave,CHI01750,19,3.8,1.0,name_exact,0
+90,15530,Rush St & Superior St,66628,41.895743,-87.625999,a3a6e866-a135-11e9-9cda-0a87ae2ba916,Rush St & Superior St,CHI00368,23,7.9,1.0,name_exact,0
+91,13431,Adler Planetarium,66608,41.866108,-87.607292,a3ab812d-a135-11e9-9cda-0a87ae2ba916,Adler Planetarium,CHI00360,39,2.5,1.0,name_exact,0
+92,13276,Stockton Dr & Wrightwood Ave,66094,41.931317,-87.638735,a3aaaba2-a135-11e9-9cda-0a87ae2ba916,Stockton Dr & Wrightwood Ave,CHI00522,15,0.6,1.0,name_exact,0
+93,TA1309000066,Ravenswood Ave & Lawrence Ave,65426,41.968858,-87.67423,a3ab9119-a135-11e9-9cda-0a87ae2ba916,Ravenswood Ave & Lawrence Ave,CHI00508,47,46.0,1.0,name_exact,0
+94,13277,Broadway & Belmont Ave,65112,41.940098,-87.64547,a3aa1623-a135-11e9-9cda-0a87ae2ba916,Broadway & Belmont Ave,CHI00239,19,1.8,1.0,name_exact,0
+95,TA1307000130,Morgan St & Polk St,64846,41.87183,-87.651035,a3a8711c-a135-11e9-9cda-0a87ae2ba916,Morgan St & Polk St,CHI00372,19,10.4,1.0,name_exact,0
+96,13192,Halsted St & Dickens Ave,63986,41.919942,-87.64884,a3a8224f-a135-11e9-9cda-0a87ae2ba916,Halsted St & Dickens Ave,CHI00291,20,1.1,1.0,name_exact,0
+97,TA1307000111,Franklin St & Lake St,63944,41.885817,-87.635499,a3a6f7a5-a135-11e9-9cda-0a87ae2ba916,Franklin St & Lake St,CHI00376,40,2.2,1.0,name_exact,0
+98,15529,Mies van der Rohe Way & Chestnut St,63807,41.898574,-87.622057,a3a62566-a135-11e9-9cda-0a87ae2ba916,Mies van der Rohe Way & Chestnut St,CHI00418,19,11.8,1.0,name_exact,0
+99,TA1308000022,Pine Grove Ave & Irving Park Rd,62639,41.954376,-87.648054,2075366191969569494,Pine Grove Ave & Irving Park Rd,CHI00482,16,10.4,1.0,name_exact,0
+100,TA1307000038,Sedgwick St & North Ave,62113,41.911367,-87.63868,a3a59915-a135-11e9-9cda-0a87ae2ba916,Sedgwick St & North Ave,CHI00257,16,44.6,1.0,name_exact,0
+101,TA1309000037,Kimbark Ave & 53rd St,61564,41.79955,-87.594759,a3aaa17b-a135-11e9-9cda-0a87ae2ba916,Kimbark Ave & 53rd St,CHI00490,19,10.7,1.0,name_exact,0
+102,TA1306000026,Racine Ave & Fullerton Ave,61306,41.925549,-87.658368,a3a4fec3-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Fullerton Ave,CHI00273,19,4.4,1.0,name_exact,0
+103,TA1306000015,Sangamon St & Lake St,61286,41.885711,-87.651457,a3a4bbba-a135-11e9-9cda-0a87ae2ba916,Sangamon St & Lake St,CHI00242,24,36.5,1.0,name_exact,0
+104,TA1309000010,Wabash Ave & 9th St,61119,41.870747,-87.625741,a3aa9c65-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & 9th St,CHI00448,19,2.5,1.0,name_exact,0
+105,RN-,Franklin St & Illinois St,60887,41.891022,-87.635467,2213470267082405144,Public Rack - Wells St & Grand Ave,,4,108.6,0.407,nearest_within_150m,1
+106,13323,Broadway & Sheridan Rd,60718,41.952807,-87.650006,a3a94bc8-a135-11e9-9cda-0a87ae2ba916,Broadway & Sheridan Rd,CHI00476,24,3.1,1.0,name_exact,0
+107,13338,Mies van der Rohe Way & Chicago Ave,60554,41.896995,-87.621755,a3a7258b-a135-11e9-9cda-0a87ae2ba916,Mies van der Rohe Way & Chicago Ave,CHI00470,15,5.6,1.0,name_exact,0
+108,TA1307000121,Halsted St & Polk St,60183,41.871833,-87.646642,a3a565b1-a135-11e9-9cda-0a87ae2ba916,Halsted St & Polk St,CHI00359,30,0.8,1.0,name_exact,0
+109,TA1307000107,Sheridan Rd & Montrose Ave,60030,41.961631,-87.65464,a3a840a6-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Montrose Ave,CHI00290,32,4.4,1.0,name_exact,0
+110,13191,Sedgwick St & Webster Ave,59385,41.922163,-87.638917,a3a61a0b-a135-11e9-9cda-0a87ae2ba916,Sedgwick St & Webster Ave,CHI00487,24,2.5,1.0,name_exact,0
+111,TA1309000035,Clark St & Winnemac Ave,58793,41.973344,-87.667843,a3aab0b6-a135-11e9-9cda-0a87ae2ba916,Clark St & Winnemac Ave,CHI00495,19,1.1,1.0,name_exact,0
+112,TA1309000004,LaSalle St & Jackson Blvd,58787,41.87812,-87.631866,a3a9d00a-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Jackson Blvd,CHI00447,35,7.3,1.0,name_exact,0
+113,TA1309000007,Franklin St & Monroe St,58149,41.880216,-87.635322,a3a9e44a-a135-11e9-9cda-0a87ae2ba916,Franklin St & Monroe St,CHI00449,48,16.0,1.0,name_exact,0
+114,13017,Franklin St & Chicago Ave,58125,41.896768,-87.635718,a3a40088-a135-11e9-9cda-0a87ae2ba916,Franklin St & Chicago Ave,CHI01745,24,6.9,1.0,name_exact,0
+115,TA1305000030,Clark St & Randolph St,58121,41.884532,-87.632224,2118391840318927564,Riley O'Neil Memorial Station at City Hall,CHI02101,30,144.6,0.281,nearest_within_150m,1
+116,TA1307000062,Sedgwick St & Huron St,58092,41.89466,-87.638388,a3a57527-a135-11e9-9cda-0a87ae2ba916,Sedgwick St & Huron St,CHI00241,27,4.1,1.0,name_exact,0
+117,13221,Wood St & Milwaukee Ave,57681,41.907643,-87.672535,2124315675815283526,Wood St & Milwaukee Ave,CHI02119,15,172.7,1.0,name_exact,0
+118,13216,State St & 33rd St,57653,41.834736,-87.625817,a3a634dd-a135-11e9-9cda-0a87ae2ba916,State St & 33rd St,CHI00223,15,0.4,1.0,name_exact,0
+119,TA1307000064,Lincoln Ave & Diversey Pkwy,57541,41.932209,-87.658655,a3a64639-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Diversey Pkwy,CHI00285,16,3.6,1.0,name_exact,0
+120,TA1307000127,Clark St & Grace St,57420,41.950809,-87.659181,a3a6fcac-a135-11e9-9cda-0a87ae2ba916,Clark St & Grace St,CHI00301,23,3.4,1.0,name_exact,0
+121,13379,Clarendon Ave & Gordon Ter,57389,41.957841,-87.649503,a3aa692e-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Gordon Ter,CHI00455,15,2.9,1.0,name_exact,0
+122,TA1307000131,Wabash Ave & Wacker Pl,56292,41.88687,-87.626071,2277268816800494490,Wabash Ave & Wacker Pl,CHI02433,30,3.4,1.0,name_exact,0
+123,13154,Sheffield Ave & Kingsbury St,55888,41.910547,-87.653136,a3a3c696-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Kingsbury St,CHI02023,16,3.7,1.0,name_exact,0
+124,13157,Aberdeen St & Jackson Blvd,55435,41.877743,-87.654808,a3a3cbac-a135-11e9-9cda-0a87ae2ba916,Aberdeen St & Jackson Blvd,CHI00406,23,2.5,1.0,name_exact,0
+125,TA1309000036,Burling St & Diversey Pkwy,55310,41.933119,-87.647759,2024842594057769234,Burling St & Diversey Pkwy,CHI00327,16,2.3,1.0,name_exact,0
+126,13427,Cityfront Plaza Dr & Pioneer Ct,55092,41.890529,-87.622069,a3a790cc-a135-11e9-9cda-0a87ae2ba916,Cityfront Plaza Dr & Pioneer Ct,CHI00483,31,4.9,1.0,name_exact,0
+127,TA1308000019,Racine Ave & Belmont Ave,54685,41.93971,-87.658865,2064963313873613218,Racine Ave & Belmont Ave,CHI00411,16,3.7,1.0,name_exact,0
+128,LP-,Lincoln Park Conservatory,54240,41.923966,-87.635845,9e1fbaaa-e872-4505-ada6-5080e62bef77,Lincoln Park Conservatory,CHI00626,31,4.3,1.0,name_exact,0
+129,TA1307000006,Southport Ave & Wellington Ave,52715,41.935735,-87.663605,a3a6c38e-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Wellington Ave,CHI00236,19,4.4,1.0,name_exact,0
+130,15534,Field Blvd & South Water St,52317,41.886292,-87.61751,a3a3888b-a135-11e9-9cda-0a87ae2ba916,Field Blvd & South Water St,CHI00383,19,6.4,1.0,name_exact,0
+131,KP1705001026,LaSalle Dr & Huron St,52122,41.894828,-87.632323,a3b3820c-a135-11e9-9cda-0a87ae2ba916,LaSalle Dr & Huron St,CHI00640,30,5.4,1.0,name_exact,0
+132,TA1307000124,Michigan Ave & 14th St,51719,41.864118,-87.623726,a3a70bbd-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & 14th St,CHI00342,19,6.5,1.0,name_exact,0
+133,13243,Milwaukee Ave & Wabansia Ave,51298,41.912619,-87.681401,a3a6d884-a135-11e9-9cda-0a87ae2ba916,Milwaukee Ave & Wabansia Ave,CHI00005,24,5.6,1.0,name_exact,0
+134,15539,Desplaines St & Jackson Blvd,51213,41.878029,-87.644031,a3a56075-a135-11e9-9cda-0a87ae2ba916,Desplaines St & Jackson Blvd,CHI00518,28,12.1,1.0,name_exact,0
+135,13303,Clark St & Chicago Ave,51118,41.896722,-87.630876,a3aaed81-a135-11e9-9cda-0a87ae2ba916,Clark St & Chicago Ave,CHI00351,11,3.3,1.0,name_exact,0
+136,13128,Clark St & North Ave,51000,41.911964,-87.631976,a3a5c440-a135-11e9-9cda-0a87ae2ba916,Clark St & North Ave,CHI00444,15,3.1,1.0,name_exact,0
+137,KA1504000134,Ritchie Ct & Banks St,50550,41.906858,-87.626206,a3a74947-a135-11e9-9cda-0a87ae2ba916,Ritchie Ct & Banks St,CHI00544,15,1.3,1.0,name_exact,0
+138,TA1309000002,Michigan Ave & Jackson Blvd,50516,41.877913,-87.624113,a3a9d529-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Jackson Blvd,CHI00452,23,71.5,1.0,name_exact,0
+139,13085,Kedzie Ave & Milwaukee Ave,50499,41.929535,-87.707907,a3a9607f-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Milwaukee Ave,CHI00378,31,61.5,1.0,name_exact,0
+140,TA1305000020,Ogden Ave & Chicago Ave,50148,41.896364,-87.654063,a3a478c9-a135-11e9-9cda-0a87ae2ba916,Ogden Ave & Chicago Ave,CHI00275,19,0.3,1.0,name_exact,0
+141,13058,Dayton St & North Ave,49284,41.91059,-87.649428,a3a497b6-a135-11e9-9cda-0a87ae2ba916,Dayton St & North Ave,CHI00240,19,1.4,1.0,name_exact,0
+142,13084,California Ave & Milwaukee Ave,49213,41.922684,-87.697146,a3a5b496-a135-11e9-9cda-0a87ae2ba916,California Ave & Milwaukee Ave,CHI00307,16,1.4,1.0,name_exact,0
+143,13133,Damen Ave & Cortland St,48898,41.915984,-87.677322,a3a80512-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Cortland St,CHI00388,19,1.1,1.0,name_exact,0
+144,TA1305000034,Honore St & Division St,48800,41.903123,-87.673892,a3a3b731-a135-11e9-9cda-0a87ae2ba916,Honore St & Division St,CHI00269,23,3.6,1.0,name_exact,0
+145,TA1308000009,Shore Dr & 55th St,48538,41.795228,-87.580779,a3a88f84-a135-11e9-9cda-0a87ae2ba916,Shore Dr & 55th St,CHI00394,19,5.6,1.0,name_exact,0
+146,13056,Canal St & Monroe St,48535,41.881775,-87.639523,a3a7775b-a135-11e9-9cda-0a87ae2ba916,Canal St & Monroe St,CHI00398,27,127.0,1.0,name_exact,0
+147,TA1308000029,Stetson Ave & South Water St,48506,41.886747,-87.62229,,,,,,,unmatched,1
+148,13389,Clarendon Ave & Junior Ter,48257,41.960991,-87.64958,a3a8855c-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Junior Ter,CHI00395,27,2.3,1.0,name_exact,0
+149,13160,May St & Taylor St,48109,41.869495,-87.655272,a3a3d1b8-a135-11e9-9cda-0a87ae2ba916,May St & Taylor St,CHI00322,16,22.8,1.0,name_exact,0
+150,TA1307000113,Southport Ave & Wrightwood Ave,47566,41.92878,-87.663898,a3a771c2-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Wrightwood Ave,CHI00339,16,1.5,1.0,name_exact,0
+151,TA1307000139,MLK Jr Dr & 29th St,47377,41.842048,-87.616986,a3a859c4-a135-11e9-9cda-0a87ae2ba916,MLK Jr Dr & 29th St,CHI00386,19,1.3,1.0,name_exact,0
+152,TA1307000001,Greenview Ave & Fullerton Ave,47167,41.92536,-87.665813,a3a76cb6-a135-11e9-9cda-0a87ae2ba916,Greenview Ave & Fullerton Ave,CHI00232,18,3.5,1.0,name_exact,0
+153,13028,900 W Harrison St,46623,41.874755,-87.649813,a3a56ae5-a135-11e9-9cda-0a87ae2ba916,900 W Harrison St,CHI01748,19,0.5,1.0,name_exact,0
+154,13229,Southport Ave & Belmont Ave,46405,41.93945,-87.663768,a3a6c910-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Belmont Ave,CHI00335,15,3.5,1.0,name_exact,0
+155,13053,Green St & Randolph St,46360,41.883397,-87.648697,430d5876-c44d-446e-ac53-065da9fb9c17,Green St & Randolph St,CHI01988,12,23.5,1.0,name_exact,0
+156,KA1504000079,Larrabee St & Division St,46328,41.903489,-87.64335,a3ac54af-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Division St,CHI00575,15,0.5,1.0,name_exact,0
+157,SL-011,Wells St & Polk St,46155,41.87269,-87.633613,a3a72fc4-a135-11e9-9cda-0a87ae2ba916,Wells St & Polk St,CHI00606,19,9.2,1.0,name_exact,0
+158,KA1504000146,Clark St & Berwyn Ave,45945,41.978002,-87.66828,a3af460f-a135-11e9-9cda-0a87ae2ba916,Clark St & Berwyn Ave,CHI00530,19,21.6,1.0,name_exact,0
+159,13059,Bissell St & Armitage Ave,45625,41.940406,-87.653222,13820eba-039d-4231-9228-005ab0f4e451,Bissell St & Armitage Ave,CHI02022,24,2460.1,1.0,name_exact,0
+160,TA1307000166,Halsted St & Willow St,45416,41.913857,-87.648772,a3a81d33-a135-11e9-9cda-0a87ae2ba916,Halsted St & Willow St,CHI00407,19,1.7,1.0,name_exact,0
+161,13074,Broadway & Wilson Ave,45387,41.965208,-87.658216,a3aa0699-a135-11e9-9cda-0a87ae2ba916,Broadway & Wilson Ave,CHI00272,23,6.5,1.0,name_exact,0
+162,13034,Michigan Ave & Pearson St,45081,41.897541,-87.62353,a3a3e158-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Pearson St,CHI01751,23,13.4,1.0,name_exact,0
+163,15545,Burnham Harbor,44890,41.857046,-87.613657,a3a378ca-a135-11e9-9cda-0a87ae2ba916,Burnham Harbor,CHI00558,23,42.2,1.0,name_exact,0
+164,13036,Michigan Ave & Madison St,44696,41.882084,-87.625139,a3a795d7-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Madison St,CHI01915,15,5.7,1.0,name_exact,0
+165,TA1306000011,Wells St & Walton St,44647,41.899936,-87.63444,a3a44ec7-a135-11e9-9cda-0a87ae2ba916,Wells St & Walton St,CHI00260,19,1.1,1.0,name_exact,0
+166,18062,Aberdeen St & Randolph St,44409,41.884127,-87.654272,a3b3634c-a135-11e9-9cda-0a87ae2ba916,Aberdeen St & Randolph St,CHI00715,24,1.6,1.0,name_exact,0
+167,13132,Damen Ave & Chicago Ave,44337,41.895707,-87.677169,a3a5ce97-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Chicago Ave,CHI00316,20,3.6,1.0,name_exact,0
+168,TA1306000032,Sheffield Ave & Willow St,44320,41.913708,-87.652851,a3a51e6e-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Willow St,CHI00264,15,2.2,1.0,name_exact,0
+169,TA1307000163,Clifton Ave & Armitage Ave,44195,41.918213,-87.65697,a3a817dc-a135-11e9-9cda-0a87ae2ba916,Clifton Ave & Armitage Ave,CHI00421,15,2.9,1.0,name_exact,0
+170,15535,Desplaines St & Randolph St,44194,41.884325,-87.644457,a3a52df5-a135-11e9-9cda-0a87ae2ba916,Desplaines St & Randolph St,CHI00370,23,71.4,1.0,name_exact,0
+171,13138,Canal St & Jackson Blvd,44064,41.877466,-87.639539,a3a4d069-a135-11e9-9cda-0a87ae2ba916,Canal St & Jackson Blvd,CHI00521,31,81.4,1.0,name_exact,0
+172,13196,Carpenter St & Huron St,43936,41.894554,-87.653457,a3a51934-a135-11e9-9cda-0a87ae2ba916,Carpenter St & Huron St,CHI00286,20,0.7,1.0,name_exact,0
+173,KA1503000015,Wabash Ave & Adams St,42958,41.879486,-87.625723,a3a42a93-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & Adams St,CHI00786,36,3.3,1.0,name_exact,0
+174,KA1503000044,Rush St & Hubbard St,41984,41.890177,-87.626214,a3a5bf01-a135-11e9-9cda-0a87ae2ba916,Rush St & Hubbard St,CHI00555,23,2.4,1.0,name_exact,0
+175,13156,Aberdeen St & Monroe St,41467,41.880418,-87.655556,a3a4e4e3-a135-11e9-9cda-0a87ae2ba916,Aberdeen St & Monroe St,CHI00321,19,77.3,1.0,name_exact,0
+176,TA1309000008,Franklin St & Adams St (Temp),41028,41.879315,-87.635512,a3a9df3a-a135-11e9-9cda-0a87ae2ba916,Franklin St & Adams St ,CHI00453,15,13.3,0.863,nearest_within_150m,1
+177,TA1309000027,Sheridan Rd & Buena Ave,40692,41.958485,-87.654999,a3aa4a58-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Buena Ave,CHI00468,19,5.9,1.0,name_exact,0
+178,TA1309000001,Halsted St & Maxwell St,40684,41.864875,-87.647076,a3a9cafa-a135-11e9-9cda-0a87ae2ba916,Halsted St & Maxwell St,CHI00437,15,0.9,1.0,name_exact,0
+179,13029,Field Museum,40471,41.865316,-87.617921,a3a53324-a135-11e9-9cda-0a87ae2ba916,Field Museum,CHI01749,55,4.5,1.0,name_exact,0
+180,13068,Western Ave & Winnebago Ave,40417,41.915545,-87.687022,a3a58ee0-a135-11e9-9cda-0a87ae2ba916,Western Ave & Winnebago Ave,CHI00282,15,2.8,1.0,name_exact,0
+181,13194,Ogden Ave & Race Ave,40049,41.891797,-87.658783,a3a767b1-a135-11e9-9cda-0a87ae2ba916,Ogden Ave & Race Ave,CHI00229,15,2.7,1.0,name_exact,0
+182,TA1309000042,Lincoln Ave & Melrose St,39891,41.939865,-87.669457,a3a5de24-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Melrose St,CHI00477,15,81.7,1.0,name_exact,0
+183,TA1309000014,Clark St & Leland Ave,39667,41.967086,-87.667367,a3aab5c1-a135-11e9-9cda-0a87ae2ba916,Clark St & Leland Ave,CHI00461,19,6.3,1.0,name_exact,0
+184,TA1309000064,Wolcott Ave & Polk St,39621,41.871288,-87.673689,a3ab86b6-a135-11e9-9cda-0a87ae2ba916,Wolcott Ave & Polk St,CHI00501,23,2.9,1.0,name_exact,0
+185,13150,Michigan Ave & 18th St,39425,41.857852,-87.624509,a3a99d47-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & 18th St,CHI00243,23,16.5,1.0,name_exact,0
+186,620,Orleans St & Chestnut St (NEXT Apts),39117,41.898106,-87.637547,a3b35e21-a135-11e9-9cda-0a87ae2ba916,Orleans St & Chestnut St (NEXT Apts),CHI01251,18,10.8,1.0,name_exact,0
+187,TA1307000061,State St & Pearson St,39070,41.897444,-87.628735,a3a55b3e-a135-11e9-9cda-0a87ae2ba916,State St & Pearson St,CHI00271,27,1.1,1.0,name_exact,0
+188,KA1503000072,Wacker Dr & Washington St,38847,41.883169,-87.637231,a3a3bc53-a135-11e9-9cda-0a87ae2ba916,Wacker Dr & Washington St,CHI01787,30,2.9,1.0,name_exact,0
+189,TA1307000164,Woodlawn Ave & 55th St,38643,41.795286,-87.596486,a3a89488-a135-11e9-9cda-0a87ae2ba916,Woodlawn Ave & 55th St,CHI00423,19,2.7,1.0,name_exact,0
+190,13217,Calumet Ave & 33rd St,38432,41.834884,-87.617939,a3a639f5-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 33rd St,CHI00224,11,18.4,1.0,name_exact,0
+191,15576,Lakefront Trail & Bryn Mawr Ave,38392,41.98402,-87.652296,97818a9b-0f86-44df-98e6-1bc16812e3d9,Lakefront Trail & Bryn Mawr Ave,CHI00298,19,2.9,1.0,name_exact,0
+192,TA1305000039,Elston Ave & Cortland St,38323,41.916414,-87.666879,a3a48d5c-a135-11e9-9cda-0a87ae2ba916,Elston Ave & Cortland St,CHI00259,23,11.2,1.0,name_exact,0
+193,13136,Damen Ave & Division St,38062,41.903263,-87.678457,a3a5d8db-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Division St,CHI00318,19,1.8,1.0,name_exact,0
+194,TA1305000005,Dearborn St & Adams St,37866,41.879256,-87.629751,a3a4203a-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Adams St 1,CHI00438,30,11.6,0.957,nearest_within_150m,1
+195,636,Orleans St & Hubbard St,37699,41.889829,-87.63655,a3b3a0c8-a135-11e9-9cda-0a87ae2ba916,Orleans St & Hubbard St,CHI00750,11,22.8,1.0,name_exact,0
+196,TA1309000006,Larrabee St & Armitage Ave,37462,41.918087,-87.643753,a3a9ecff-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Armitage Ave,CHI00441,15,0.4,1.0,name_exact,0
+197,13224,Ashland Ave & Blackhawk St,37440,41.907058,-87.667246,a3aad940-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Blackhawk St,CHI00333,16,1.0,1.0,name_exact,0
+198,KA1504000104,Paulina St & Flournoy St,37274,41.873018,-87.669099,a3acc133-a135-11e9-9cda-0a87ae2ba916,Paulina St & Flournoy St,CHI00627,31,5.7,1.0,name_exact,0
+199,TA1305000035,State St & Van Buren St,37087,41.877162,-87.627876,a3a40ad8-a135-11e9-9cda-0a87ae2ba916,State St & Van Buren St,CHI00246,27,3.4,1.0,name_exact,0
+200,SL-010,Financial Pl & Ida B Wells Dr,37048,41.875022,-87.633107,a3a50991-a135-11e9-9cda-0a87ae2ba916,Financial Pl & Ida B Wells Dr,CHI00781,31,1.1,1.0,name_exact,0
+201,23003,Halsted St & Fulton St,36863,41.887014,-87.648205,2126942354115684484,Halsted St & Fulton St,CHI02118,15,82.5,1.0,name_exact,0
+202,13006,LaSalle St & Washington St,36802,41.882673,-87.632519,a3a53843-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Calhoun Pl ,CHI01666,15,1.3,0.735,nearest_within_150m,1
+203,13289,Eckhart Park,36694,41.896386,-87.661,a3a4f993-a135-11e9-9cda-0a87ae2ba916,Eckhart Park,CHI00349,19,1.9,1.0,name_exact,0
+204,13409,Sangamon St & Washington Blvd,36567,41.883099,-87.651102,a3a84ab4-a135-11e9-9cda-0a87ae2ba916,Sangamon St & Washington Blvd,CHI00439,15,7.3,1.0,name_exact,0
+205,TA1309000030,Southport Ave & Clybourn Ave,36535,41.920847,-87.66401,a3aa4f80-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Clybourn Ave,CHI00466,16,28.7,1.0,name_exact,0
+206,WL-011,Jefferson St & Monroe St,36468,41.880305,-87.64274,a3a4c618-a135-11e9-9cda-0a87ae2ba916,Jefferson St & Monroe St,CHI00513,19,2.8,1.0,name_exact,0
+207,13102,Calumet Ave & 18th St,36334,41.857644,-87.619457,a3aaf2ac-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 18th St,CHI02039,15,4.9,1.0,name_exact,0
+208,SL-012,Wabash Ave & 16th St,36153,41.860392,-87.625822,a3a4c0df-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & 16th St,CHI00604,39,1.1,1.0,name_exact,0
+209,chargingstx1,Bissell St & Armitage Ave*,35741,41.918348,-87.652187,13820eba-039d-4231-9228-005ab0f4e451,Bissell St & Armitage Ave,CHI02022,24,5.8,0.98,nearest_within_150m,1
+210,TA1309000011,Ellis Ave & 58th St,35635,41.788743,-87.601318,a3aabfe3-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 58th St,CHI00460,19,1.3,1.0,name_exact,0
+211,639,Lakefront Trail & Wilson Ave,34638,41.965741,-87.645151,a3b424f6-a135-11e9-9cda-0a87ae2ba916,Lakefront Trail & Wilson Ave,CHI01209,15,32.8,1.0,name_exact,0
+212,13108,Broadway & Argyle St,34587,41.97382,-87.659736,a3aa10ca-a135-11e9-9cda-0a87ae2ba916,Broadway & Argyle St,CHI00311,19,45.7,1.0,name_exact,0
+213,SL-007,State St & Harrison St,34226,41.874037,-87.627715,a3a37e26-a135-11e9-9cda-0a87ae2ba916,State St & Harrison St,CHI01774,23,1.7,1.0,name_exact,0
+214,KA1504000116,Larrabee St & Oak St,34063,41.900231,-87.642987,a3ac6f28-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Oak St,CHI00701,19,83.3,1.0,name_exact,0
+215,TA1305000037,Paulina Ave & North Ave,34028,41.91009,-87.670007,a3a3b202-a135-11e9-9cda-0a87ae2ba916,Paulina Ave & North Ave,CHI00258,15,27.0,1.0,name_exact,0
+216,13290,Noble St & Milwaukee Ave,33500,41.900636,-87.662527,a3a3f5e9-a135-11e9-9cda-0a87ae2ba916,Noble St & Milwaukee Ave,CHI00457,15,9.7,1.0,name_exact,0
+217,KA1504000151,Clark St & Bryn Mawr Ave,33337,41.983572,-87.669165,a3af368c-a135-11e9-9cda-0a87ae2ba916,Clark St & Bryn Mawr Ave,CHI00608,15,2.5,1.0,name_exact,0
+218,TA1309000063,Lake Park Ave & 56th St,33152,41.79326,-87.587801,,,,,,,unmatched,1
+219,TA1307000070,Damen Ave & Thomas St (Augusta Blvd),33061,41.901332,-87.677427,a3a75885-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Thomas St (Augusta Blvd),CHI00296,24,2.4,1.0,name_exact,0
+220,TA1309000043,Southport Ave & Irving Park Rd,32965,41.954157,-87.664325,a3aa8ca0-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Irving Park Rd,CHI00481,15,3.5,1.0,name_exact,0
+221,18003,Fairbanks St & Superior St,32832,41.895759,-87.620137,a3b39bb0-a135-11e9-9cda-0a87ae2ba916,Fairbanks St & Superior St,CHI00697,11,3.0,1.0,name_exact,0
+222,KA1503000007,Cornell Ave & Hyde Park Blvd,32627,41.802423,-87.586908,a3ad61c2-a135-11e9-9cda-0a87ae2ba916,Cornell Ave & Hyde Park Blvd,CHI02034,19,2.3,1.0,name_exact,0
+223,TA1309000059,Racine Ave & Wrightwood Ave,32544,41.92889,-87.658977,a3ab8bee-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Wrightwood Ave,CHI00506,15,0.6,1.0,name_exact,0
+224,13109,Broadway & Berwyn Ave,32430,41.978347,-87.659775,a3aa0bb7-a135-11e9-9cda-0a87ae2ba916,Broadway & Berwyn Ave,CHI00414,15,1.9,1.0,name_exact,0
+225,13353,Ada St & Washington Blvd,32179,41.882837,-87.6612,a3ac1607-a135-11e9-9cda-0a87ae2ba916,Ada St & Washington Blvd,CHI00278,15,0.9,1.0,name_exact,0
+226,15541,Buckingham Fountain,31623,41.87444,-87.621428,,,,,,,unmatched,1
+227,18067,Walsh Park,31517,41.914582,-87.667965,a3b38728-a135-11e9-9cda-0a87ae2ba916,Walsh Park,CHI00716,23,3.2,1.0,name_exact,0
+228,WL-008,Clinton St & Roosevelt Rd,31467,41.867121,-87.641072,a3a4881d-a135-11e9-9cda-0a87ae2ba916,Clinton St & Roosevelt Rd,CHI00497,15,1.4,1.0,name_exact,0
+229,TA1305000010,Michigan Ave & Ida B Wells Dr,31316,41.876207,-87.624421,a3a4499f-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Ida B Wells Dr,CHI00250,23,3.6,1.0,name_exact,0
+230,KA1504000171,Marine Dr & Ainslie St,30987,41.971596,-87.650167,a3af52bc-a135-11e9-9cda-0a87ae2ba916,Marine Dr & Ainslie St,CHI00617,23,1.1,1.0,name_exact,0
+231,13139,Throop St & Taylor St,30532,41.868921,-87.65913,a3a3c174-a135-11e9-9cda-0a87ae2ba916,Throop St & Taylor St,CHI00389,15,5.3,1.0,name_exact,0
+232,637,Wood St & Chicago Ave,30301,41.895571,-87.672051,a3b419d9-a135-11e9-9cda-0a87ae2ba916,Wood St & Chicago Ave,CHI01183,16,7.2,1.0,name_exact,0
+233,TA1306000008,Larrabee St & North Ave,30276,41.910177,-87.643508,a3a3eb9a-a135-11e9-9cda-0a87ae2ba916,Larrabee St & North Ave,CHI00297,20,3.8,1.0,name_exact,0
+234,TA1305000017,Halsted St & Roosevelt Rd,30273,41.867354,-87.648636,a3a47dde-a135-11e9-9cda-0a87ae2ba916,Halsted St & Roosevelt Rd,CHI00364,23,3.5,1.0,name_exact,0
+235,13319,Ashland Ave & Grace St,30114,41.950682,-87.668694,a3ac1bc9-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Grace St,CHI00503,24,0.5,1.0,name_exact,0
+236,TA1306000025,Racine Ave & Congress Pkwy,30004,41.874642,-87.657035,a3a405a1-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Congress Pkwy,CHI00265,19,0.5,1.0,name_exact,0
+237,TA1307000140,Western Ave & Leland Ave,29863,41.966414,-87.688687,a3a866a5-a135-11e9-9cda-0a87ae2ba916,Western Ave & Leland Ave,CHI00435,19,60.3,1.0,name_exact,0
+238,13248,Ashland Ave & Augusta Blvd,29583,41.899628,-87.66799,a3a3fb5d-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Augusta Blvd,CHI02012,15,34.7,1.0,name_exact,0
+239,15571,Broadway & Granville Ave,29500,41.994773,-87.660285,a3af1767-a135-11e9-9cda-0a87ae2ba916,Broadway & Granville Ave,CHI00563,23,0.8,1.0,name_exact,0
+240,13247,Ashland Ave & Chicago Ave,29443,41.895829,-87.667727,a3ac2b9c-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Chicago Ave,CHI00338,15,13.9,1.0,name_exact,0
+241,KA1706005007,Delano Ct & Roosevelt Rd,29432,41.867491,-87.632195,a3b37ce0-a135-11e9-9cda-0a87ae2ba916,Delano Ct & Roosevelt Rd,CHI00612,19,0.4,1.0,name_exact,0
+242,13075,Wentworth Ave & Cermak Rd,29195,41.853112,-87.631918,532a6e43-6efc-4c87-81a8-c75dfd8e8fde,Wentworth Ave & Cermak Rd*,CHI02021,16,12.0,0.98,nearest_within_150m,1
+243,KA1503000022,Clark St & Montrose Ave,28941,41.961568,-87.666115,a3a84fb8-a135-11e9-9cda-0a87ae2ba916,Clark St & Montrose Ave,CHI00562,19,6.9,1.0,name_exact,0
+244,15575,Broadway & Thorndale Ave,28886,41.98974,-87.660135,a3af2c5f-a135-11e9-9cda-0a87ae2ba916,Broadway & Thorndale Ave,CHI00571,19,0.6,1.0,name_exact,0
+245,KA1504000103,Western Ave & Walton St,28836,41.89842,-87.686591,a3ac9d43-a135-11e9-9cda-0a87ae2ba916,Western Ave & Walton St,CHI00576,23,0.5,1.0,name_exact,0
+246,TA1305000009,Clark St & Ida B Wells Dr,28654,41.87594,-87.630665,a3a46361-a135-11e9-9cda-0a87ae2ba916,Clark St & Ida B Wells Dr,CHI00216,35,6.7,1.0,name_exact,0
+247,KA1503000059,Lake Park Ave & 53rd St,28507,41.799524,-87.586437,a3ad6c01-a135-11e9-9cda-0a87ae2ba916,Lake Park Ave & 53rd St,CHI00559,15,3.5,1.0,name_exact,0
+248,TA1307000119,Clarendon Ave & Leland Ave,28294,41.967942,-87.650018,a3a9309d-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Leland Ave,CHI00365,15,3.2,1.0,name_exact,0
+249,TA1307000048,Fort Dearborn Dr & 31st St,28268,41.838551,-87.608228,a3a640d1-a135-11e9-9cda-0a87ae2ba916,Fort Dearborn Dr & 31st St,CHI00222,27,1.0,1.0,name_exact,0
+250,13294,Greenview Ave & Diversey Pkwy,28015,41.932605,-87.665949,,,,,,,unmatched,1
+251,13164,Racine Ave & 18th St,27836,41.858227,-87.656468,a3a3ace6-a135-11e9-9cda-0a87ae2ba916,Racine Ave & 18th St,CHI00277,15,19.5,1.0,name_exact,0
+252,13269,Ashland Ave & Wellington Ave,27768,41.936075,-87.66984,a3a89ea8-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Wellington Ave,CHI00408,20,2.9,1.0,name_exact,0
+253,624,Dearborn St & Van Buren St,27342,41.876215,-87.629231,a3b372b1-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Van Buren St,CHI01076,15,8.6,1.0,name_exact,0
+254,TA1308000005,Leavitt St & North Ave,27182,41.910357,-87.682357,a3a7e69e-a135-11e9-9cda-0a87ae2ba916,Leavitt St & North Ave,CHI00428,23,22.1,1.0,name_exact,0
+255,TA1307000115,Clybourn Ave & Division St,26991,41.904595,-87.640571,a3a6054c-a135-11e9-9cda-0a87ae2ba916,Clybourn Ave & Division St,CHI00344,15,2.5,1.0,name_exact,0
+256,TA1308000021,Winthrop Ave & Lawrence Ave,26932,41.968817,-87.65765,a3a93b6d-a135-11e9-9cda-0a87ae2ba916,Winthrop Ave & Lawrence Ave,CHI00391,15,0.9,1.0,name_exact,0
+257,TA1309000041,Sheridan Rd & Lawrence Ave,26812,41.969498,-87.654707,a3aaa68b-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Lawrence Ave,CHI00492,19,2.5,1.0,name_exact,0
+258,15578,Broadway & Ridge Ave,26735,41.984045,-87.660276,a3af3bac-a135-11e9-9cda-0a87ae2ba916,Broadway & Ridge Ave,CHI00337,15,0.2,1.0,name_exact,0
+259,13124,Cannon Dr & Fullerton Ave,26713,41.926744,-87.634438,a3a41004-a135-11e9-9cda-0a87ae2ba916,Cannon Dr & Fullerton Ave,CHI00314,15,1.6,1.0,name_exact,0
+260,13215,Rhodes Ave & 32nd St,26588,41.836386,-87.613498,a3a96fd5-a135-11e9-9cda-0a87ae2ba916,Rhodes Ave & 32nd St,CHI00328,11,20.0,1.0,name_exact,0
+261,chargingstx4,Morgan St & Lake St*,26516,41.885513,-87.652316,2233046220908390066,Lake/Morgan Corral,,24,1.6,0.421,nearest_within_150m,1
+262,TA1305000004,McCormick Place,26419,41.851417,-87.618859,a3a4a202-a135-11e9-9cda-0a87ae2ba916,McCormick Place,CHI00607,27,5.1,1.0,name_exact,0
+263,13197,Elizabeth St & Fulton St,26171,41.886682,-87.658917,a3a7faf7-a135-11e9-9cda-0a87ae2ba916,Elizabeth St & Fulton St,CHI00280,15,54.2,1.0,name_exact,0
+264,13285,Wood St & Taylor St (Temp),26071,41.869309,-87.67374,a3aa82d0-a135-11e9-9cda-0a87ae2ba916,Wood St & Taylor St (Temp),CHI00440,23,5.0,1.0,name_exact,0
+265,13206,Loomis St & Jackson Blvd,25845,41.877947,-87.662013,a3a62aad-a135-11e9-9cda-0a87ae2ba916,Loomis St & Jackson Blvd,CHI00230,19,0.6,1.0,name_exact,0
+266,chargingstx3,Green St & Randolph St*,25723,41.883628,-87.648568,430d5876-c44d-446e-ac53-065da9fb9c17,Green St & Randolph St,CHI01988,12,5.6,0.978,nearest_within_150m,1
+267,13257,Campbell Ave & North Ave,25668,41.910532,-87.689557,a3a6e359-a135-11e9-9cda-0a87ae2ba916,Campbell Ave & North Ave,CHI00341,16,0.3,1.0,name_exact,0
+268,15550,Canal St & Taylor St,25435,41.870226,-87.639473,a3ad523f-a135-11e9-9cda-0a87ae2ba916,Canal St & Taylor St,CHI00532,15,3.4,1.0,name_exact,0
+269,657,Wood St & Augusta Blvd,25300,41.899096,-87.672166,a3b481e1-a135-11e9-9cda-0a87ae2ba916,Wood St & Augusta Blvd,CHI00788,16,9.9,1.0,name_exact,0
+270,TA1307000158,Damen Ave & Leland Ave,25154,41.967065,-87.679023,a3a87631-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Leland Ave,CHI00381,15,4.7,1.0,name_exact,0
+271,13296,Ashland Ave & Wrightwood Ave,25135,41.92883,-87.668527,a3a701b8-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Wrightwood Ave,CHI00276,15,1.6,1.0,name_exact,0
+272,13288,Damen Ave & Charleston St,25080,41.920074,-87.677896,a3aa5ed1-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Charleston St,CHI00403,11,3.5,1.0,name_exact,0
+273,13144,Seeley Ave & Roscoe St,25008,41.943378,-87.679639,a3aa54a0-a135-11e9-9cda-0a87ae2ba916,Seeley Ave & Roscoe St,CHI00475,18,3.3,1.0,name_exact,0
+274,SL-009,Clark St & 9th St (AMLI),24950,41.870814,-87.63121,a3acef62-a135-11e9-9cda-0a87ae2ba916,Clark St & 9th St (AMLI),CHI01776,15,3.0,1.0,name_exact,0
+275,KA1503000052,Ellis Ave & 53rd St,24401,41.799354,-87.600975,a3ad66e6-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 53rd St,CHI00585,18,2.5,1.0,name_exact,0
+276,TA1309000029,Leavitt St & Armitage Ave,24329,41.917795,-87.682458,a3aa59bb-a135-11e9-9cda-0a87ae2ba916,Leavitt St & Armitage Ave,CHI00467,11,2.1,1.0,name_exact,0
+277,TA1308000031,Logan Blvd & Elston Ave,24280,41.92945,-87.684164,a3a95669-a135-11e9-9cda-0a87ae2ba916,Logan Blvd & Elston Ave,CHI00410,27,1.7,1.0,name_exact,0
+278,604,Sheridan Rd & Noyes St (NU),24231,42.057947,-87.677409,a3b30b06-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Noyes St (NU),CHI01114,15,32.5,1.0,name_exact,0
+279,17660,California Ave & Cortez St,24109,41.900372,-87.696709,a3b3686c-a135-11e9-9cda-0a87ae2ba916,California Ave & Cortez St,CHI00700,15,1.1,1.0,name_exact,0
+280,TA1306000006,Orleans St & Elm St,23886,41.902916,-87.637722,a3a3d6f0-a135-11e9-9cda-0a87ae2ba916,Orleans St & Elm St,CHI00263,15,1.1,1.0,name_exact,0
+281,TA1307000156,Lincoln Ave & Sunnyside Ave,23821,41.963001,-87.684802,a3a87b3f-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Sunnyside Ave,CHI00425,15,1.7,1.0,name_exact,0
+282,TA1309000055,Emerald Ave & 31st St,23819,41.838211,-87.645142,a3aaf7bc-a135-11e9-9cda-0a87ae2ba916,Emerald Ave & 31st St,CHI00486,15,1.5,1.0,name_exact,0
+283,13434,Ashland Ave & Grand Ave,23748,41.891078,-87.666645,a3a9b1d7-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Grand Ave,CHI00362,15,2.9,1.0,name_exact,0
+284,596,Benson Ave & Church St,23624,42.047741,-87.683384,a3b2e20c-a135-11e9-9cda-0a87ae2ba916,Benson Ave & Church St,CHI00737,19,53.2,1.0,name_exact,0
+285,TA1306000007,Larrabee St & Menomonee St,23581,41.914687,-87.643335,a3a3f0c6-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Menomonee St,CHI00262,15,1.4,1.0,name_exact,0
+286,13241,Western Ave & Division St,23491,41.902902,-87.687325,a3aa453c-a135-11e9-9cda-0a87ae2ba916,Western Ave & Division St,CHI00375,23,4.3,1.0,name_exact,0
+287,TA1307000149,Ravenswood Ave & Irving Park Rd,23396,41.954654,-87.67391,a3a8804b-a135-11e9-9cda-0a87ae2ba916,Ravenswood Ave & Irving Park Rd,CHI00309,19,4.3,1.0,name_exact,0
+288,20246.0,N Green St & W Lake St,23385,41.887848,-87.649239,2116941558607507816,Peoria St & Kinzie St,CHI02098,19,130.1,0.558,nearest_within_150m,1
+289,TA1307000138,Lincoln Ave & Roscoe St,23345,41.936353,-87.671598,4843d153-c725-4230-a4c7-402da6a62143,Lincoln Ave & Roscoe St,CHI01837,16,781.9,1.0,name_exact,0
+290,13135,Blue Island Ave & 18th St,23144,41.857524,-87.661577,a3a5d3bb-a135-11e9-9cda-0a87ae2ba916,Blue Island Ave & 18th St,CHI00443,15,4.9,1.0,name_exact,0
+291,TA1307000144,Wolcott (Ravenswood) Ave & Montrose Ave,23025,41.961409,-87.676203,a3a85eda-a135-11e9-9cda-0a87ae2ba916,Wolcott (Ravenswood) Ave & Montrose Ave,CHI00357,15,2.8,1.0,name_exact,0
+292,TA1308000006,Damen Ave & Grand Ave,22917,41.892107,-87.676887,a3a7eba7-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Ohio St,CHI00417,23,31.9,0.65,nearest_within_150m,1
+293,TA1309000026,Lincoln Ave & Belle Plaine Ave,22848,41.955998,-87.68021,a3aa2078-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Belle Plaine Ave,CHI00464,15,4.0,1.0,name_exact,0
+294,13073,Ashland Ave & Lake St,22689,41.885931,-87.667171,a3a59ec3-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Lake St,CHI00384,19,1.2,1.0,name_exact,0
+295,15651,Humboldt Blvd & Armitage Ave,22593,41.917506,-87.701806,a3b029be-a135-11e9-9cda-0a87ae2ba916,Humboldt Blvd & Armitage Ave,CHI00636,19,0.9,1.0,name_exact,0
+296,654,Racine Ave & Washington Blvd,22281,41.883031,-87.656986,a3b4728f-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Washington Blvd,CHI00791,11,5.4,1.0,name_exact,0
+297,chargingstx5,Lincoln Ave & Roscoe St*,22184,41.943341,-87.67071,4843d153-c725-4230-a4c7-402da6a62143,Lincoln Ave & Roscoe St,CHI01837,16,3.7,0.979,nearest_within_150m,1
+298,13163,Morgan St & 18th St,21864,41.858096,-87.651093,a3a3a7b4-a135-11e9-9cda-0a87ae2ba916,Morgan St & 18th St,CHI00479,15,1.9,1.0,name_exact,0
+299,KA1503000074,Museum of Science and Industry,21637,41.791746,-87.583956,a3ad8587-a135-11e9-9cda-0a87ae2ba916,Griffin Museum of Science and Industry,CHI00574,27,2.1,0.882,nearest_within_150m,1
+300,KA1503000034,LaSalle St & Adams St,21430,41.879392,-87.631972,a3a42fa7-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Adams St,CHI00451,15,5.4,1.0,name_exact,0
