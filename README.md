@@ -139,7 +139,7 @@ Intervals are 95% day-block bootstrap intervals (2,000 resamples of whole days).
 - **MAE ratio, primary model to best baseline: 1.116** (95% interval 1.099 to 1.134). The
   primary model is 11.6% worse on MAE, not 5% better. **The MAE rule fails.**
 - The secondary model is also worse than B2 on MAE (1.462 against 1.330). It is slightly better
-  than the primary model on MAE and on deviance, and its deviance is 1% below B2 (1.757 against
+  than the primary model on MAE and on deviance, and its deviance is 1.2% below B2 (1.757 against
   1.778). Its intervals overlap the primary model's on both measures.
 - The primary model is essentially tied with B2 on Poisson deviance (1.772 against 1.778).
 
@@ -259,8 +259,9 @@ is the dock count from the 2026-10-29 station list.
 - 291 of 297 stations have a capacity. Six are excluded (`results/c4_run_info.json`).
 - **The results are not usable yet.** Across the network, rides that leave a station must
   arrive somewhere, so the average departure rate and the average arrival rate should be close
-  over a long period. Here the departure rate averages 2.511 rides per station-hour
-  (the NB forecast for July to September 2025), and the arrival rate averages 1.567 (the
+  over a long period. Here the departure rate averages 2.511 rides per station-hour over the
+  291 stations with capacity (the NB forecast for July to September 2025; 2.505 over all 297
+  stations), and the arrival rate averages 1.567 (the
   training average of ends over all months from 2021 to 2024). Their ratio is 1.60.
   The steady-state formula then puts most station-hours near empty. The predicted share of
   station-hours that are empty or full is 0.44, and 251,903 of 642,528 station-hours (39%)
