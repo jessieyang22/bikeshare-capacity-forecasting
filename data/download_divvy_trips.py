@@ -6,7 +6,7 @@ Divvy publishes one zip file per month of rides. This script:
 1. Asks the public bucket for its list of files.
 2. Keeps only the monthly files in the requested range (default 2021-01 to 2025-10).
    The October 2025 file is included only so that rides which start on 2025-09-30 and end
-   in October are not lost (the monthly files are not all cut by start time; see DATA.md).
+   in October are not lost (the monthly files are not all cut by start time; see data/README_data.md).
 3. Downloads each file into data/raw/divvy/ (skipped if already present with the same size).
 4. Writes a manifest with the file size, SHA-256 checksum, the server's Last-Modified
    time and the time we downloaded it. The manifest records the data version.

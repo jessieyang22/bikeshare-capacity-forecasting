@@ -1,0 +1,6 @@
+month,starts_name_rule,starts_id_rule,starts_both_rules,name_only,id_only,id_and_name_point_to_different_stations
+202507,479128,478307.0,475515.0,3613.0,2792.0,0.0
+202508,484777,495529.0,481317.0,3170.0,13922.0,290.0
+202509,423576,434952.0,422295.0,739.0,12115.0,542.0
+202510,44,48.0,44.0,0.0,4.0,0.0
+model_test_window_arrays,1387525,,,,,

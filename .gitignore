@@ -13,3 +13,7 @@ __pycache__/
 .Rdata
 .Rproj.user/
 .venv/
+
+# macOS housekeeping and large binary model outputs (never committed).
+.DS_Store
+*.npz

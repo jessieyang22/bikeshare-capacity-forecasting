@@ -1,0 +1,9 @@
+window,item,value
+2021-2024,analysis station IDs in the drift file,300.0
+2021-2024,IDs whose top name covers below 90% of starts,16.0
+2021-2024,IDs whose top name covers below 70% of starts,7.0
+2021-2024,lowest top-name share: ID TA1309000042 (Lincoln Ave & Melrose St),0.38224160838284327
+2021-2024,lowest top-name share: ID TA1306000015 (Sangamon St & Lake St),0.517442809124433
+2021-2024,lowest top-name share: ID 13053 (Green St & Randolph St),0.5597282139775669
+2021-2024,lowest top-name share: ID 13074 (Broadway & Wilson Ave),0.5790424570912376
+2021-2024,lowest top-name share: ID 13197 (Elizabeth St & Fulton St),0.5898131519620955

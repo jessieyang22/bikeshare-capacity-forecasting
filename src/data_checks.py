@@ -1,4 +1,4 @@
-"""Checks on the trip files that DATA.md reports (DESIGN.md section 3 and C1 checks).
+"""Checks on the trip files that data/README_data.md reports (DESIGN.md section 3 and C1 checks).
 
 Plain-English summary
 ---------------------

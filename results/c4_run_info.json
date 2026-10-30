@@ -1,16 +1,15 @@
 {
   "stations_in_analysis": 297,
-  "stations_with_capacity": 291,
-  "stations_excluded": [
-    "13061",
-    "KA1503000041",
-    "TA1308000029",
-    "TA1309000063",
-    "15541",
-    "13294"
-  ],
   "test_hours": 2208,
   "test_days": 92,
-  "lambda_in_source": "training-period mean of ride ends by station and hour of week (baseline)",
+  "primary_capacity_source": "crosswalk 2025 trip-file ID matched to GBFS short_name (2026-10-29 snapshot)",
+  "primary_arrival_source": "July-Sept training-period mean of ride ends by station and hour of week (2021-2024)",
+  "capacity_source_disagreements_between_methods": 16,
+  "primary_top50": {
+    "top50_lambda_in_below_0_05": 50,
+    "top50_lambda_in_median": 0.0,
+    "top50_hour_of_day_0_to_2": 24,
+    "top50_distinct_stations": 4
+  },
   "pass_rule_status": "NOT RUN: needs Phase B observed inventory (DESIGN.md 5.7 queueing rule)"
 }

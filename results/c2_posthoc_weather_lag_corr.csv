@@ -1,0 +1,3 @@
+window,item,value
+training,"corr(temp_t, temp_t-168)",0.7898775771816218
+test,"corr(temp_t, temp_t-168)",0.4850937986573656

@@ -1,0 +1,9 @@
+window,model,mae
+validation,NB integer median (post-hoc),0.7877028012878807
+validation,NB mean scaled by 0.84 (post-hoc),0.860622590555186
+validation,NB mean (frozen),0.9090097183014411
+validation,B2 (frozen),1.1590728154398795
+test,NB integer median (post-hoc),1.3157465354023326
+test,NB mean scaled by 0.84 (post-hoc),1.3808361081630014
+test,NB mean (frozen),1.4846895861364253
+test,B2 (frozen),1.3298684250323571

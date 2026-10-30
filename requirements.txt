@@ -1,0 +1,8 @@
+# Versions used for the Phase A results (checked 2026-10-30 on macOS, Python 3.9.6).
+# DESIGN.md mentions Python 3.11; the results were produced with 3.9.6.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+holidays==0.83
+# R (figures only): R 4.6.1, ggplot2 4.0.3, readr 2.2.0

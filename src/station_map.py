@@ -23,7 +23,7 @@ are used to keep one rule for all steps.
 
 Inputs
     results/station_set_300.csv             (from src/station_set.py)
-    data/raw/gbfs/station_information_<date>.json   (latest file present)
+    data/raw/gbfs/station_information_2026-10-29.json   (pinned snapshot, GBFS_SNAPSHOT)
     data/raw/divvy/*-divvy-tripdata.zip     (training months only)
 
 Outputs (committed, small)
@@ -51,6 +51,7 @@ RAW = os.path.join(HERE, "..", "data", "raw")
 RESULTS = os.path.join(HERE, "..", "results")
 TRAIN_START, TRAIN_END = "202101", "202412"
 MAX_MATCH_METRES = 150.0
+GBFS_SNAPSHOT = "2026-10-29"  # the live station list used for all capacities (see README section 10)
 CHUNK = 400_000
 
 
@@ -107,11 +108,11 @@ def main():
     locs = mean_start_locations(set(ids))
     print(f"Mean start locations for {len(locs)} of {len(ids)} station IDs.", flush=True)
 
-    info_paths = sorted(glob.glob(os.path.join(RAW, "gbfs", "station_information_*.json")))
-    if not info_paths:
-        print("No GBFS station_information file. Run src/station_set.py first.", file=sys.stderr)
+    # The snapshot is pinned by name so that a later run cannot silently switch the capacities.
+    info_path = os.path.join(RAW, "gbfs", f"station_information_{GBFS_SNAPSHOT}.json")
+    if not os.path.exists(info_path):
+        print(f"Missing {info_path}. Run src/station_set.py for {GBFS_SNAPSHOT} first.", file=sys.stderr)
         return 1
-    info_path = info_paths[-1]
     with open(info_path, "rb") as f:
         live = json.loads(f.read().decode("utf-8"))["data"]["stations"]
     by_name = defaultdict(list)

@@ -10,7 +10,7 @@ Plain-English summary
 4. Keeps the 300 IDs with the most ride starts. This is the analysis set for every later
    phase and check.
 5. Checks how the 300 IDs line up with the live GBFS station list (exact name match and
-   short_name match). The join method is recorded in DATA.md. The mapping itself is built
+   short_name match). The join method is recorded in data/README_data.md. The mapping itself is built
    in C1, not here.
 
 Outputs (committed, small):

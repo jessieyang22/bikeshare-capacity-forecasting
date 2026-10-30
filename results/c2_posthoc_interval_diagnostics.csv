@@ -1,0 +1,29 @@
+window,item,value
+validation,integer NB 80% coverage (uncorrected),0.9603092092154952
+validation,model-implied 80% coverage of the integer interval (mean of P(lo <= Y <= hi) under the NB),0.935415682163491
+validation,share of rows with lower 80% bound equal to 0,0.993084579775807
+validation,randomized PIT central 80% share (0.10 to 0.90),0.8367224319331158
+validation,randomized PIT decile share 1,0.09138975913095186
+validation,randomized PIT decile share 2,0.0922099961934178
+validation,randomized PIT decile share 3,0.0966802106567246
+validation,randomized PIT decile share 4,0.10174893458338082
+validation,randomized PIT decile share 5,0.10937760442710938
+validation,randomized PIT decile share 6,0.11428662246069568
+validation,randomized PIT decile share 7,0.11544952944906894
+validation,randomized PIT decile share 8,0.10998851823166812
+validation,randomized PIT decile share 9,0.09698101593105046
+validation,randomized PIT decile share 10,0.07188780893593236
+test,integer NB 80% coverage (uncorrected),0.9675407456204558
+test,model-implied 80% coverage of the integer interval (mean of P(lo <= Y <= hi) under the NB),0.9219644026614789
+test,share of rows with lower 80% bound equal to 0,0.9693462401795735
+test,randomized PIT central 80% share (0.10 to 0.90),0.8705289611086713
+test,randomized PIT decile share 1,0.07993430683648076
+test,randomized PIT decile share 2,0.08257087786073293
+test,randomized PIT decile share 3,0.09244010149807251
+test,randomized PIT decile share 4,0.10795149563265505
+test,randomized PIT decile share 5,0.12333784706973112
+test,randomized PIT decile share 6,0.13268250134192164
+test,randomized PIT decile share 7,0.13061319718928416
+test,randomized PIT decile share 8,0.11512162689698921
+test,randomized PIT decile share 9,0.08581131361928464
+test,randomized PIT decile share 10,0.049536732054847994

@@ -47,7 +47,7 @@ CHICAGO = ZoneInfo("America/Chicago")
 POLL_SECONDS = 300
 
 # Only these fields are kept. The full feed has about 2,000 stations and about 0.76 MB per
-# response. Keeping the needed fields only keeps the 13-week collection small (see DATA.md).
+# response. Keeping the needed fields only keeps the 13-week collection small (see data/README_data.md).
 KEEP_FIELDS = [
     "station_id",
     "num_bikes_available",

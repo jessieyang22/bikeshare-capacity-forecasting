@@ -1,0 +1,8 @@
+window,item,value
+training,hours whose one-week lag is a nonexistent hour (set to zero),4
+training,station-hours with a false zero lag,1188
+validation,hours whose one-week lag is a nonexistent hour (set to zero),1
+validation,station-hours with a false zero lag,297
+test,hours whose one-week lag is a nonexistent hour (set to zero),0
+test,station-hours with a false zero lag,0
+all,nonexistent (spring-forward) hours in the grid,5

@@ -1,0 +1,5 @@
+window,item,value
+provenance,data/interim/c2_preds_main.npz,sha256=db3f0b005fc1b8588e8a88a6f3addeea4d8448fafd3708aef4466b439d0b87f7 mtime=2026-10-30 01:25:27
+provenance,results/c2_test_metrics_main.csv,sha256=a2f340da6a84be8f6d3c3f07617b2d74c512f0f0ea9593420a9bc726d8dd9d0b mtime=2026-10-30 01:26:18
+provenance,results/c2_rule_check_main.json,sha256=827802c9654d7f5bd55467f842ad760bb05c3783506a9d2abbf88979f2ec83c4 mtime=2026-10-30 01:26:18
+provenance,data/interim/c2_arrays.npz,sha256=3eb4a8d47e30f700fa5d54831a7985e1def5e9711d1192bf0cb61c2ae21624d0 mtime=2026-10-30 00:56:26
