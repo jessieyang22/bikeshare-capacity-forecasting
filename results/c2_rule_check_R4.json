@@ -1,0 +1,14 @@
+{
+  "variant": "R4",
+  "best_baseline": "B2 station x hour-of-week mean",
+  "best_baseline_mae": 0.931242658816362,
+  "nb_mae": 1.0479894212188212,
+  "mae_reduction_vs_best_baseline": -0.12536663918601829,
+  "mae_rule_passed": false,
+  "cqr_cov80": 0.9666935957696827,
+  "coverage_rule_passed": false,
+  "demand_rule_passed": false,
+  "n_test_rows": 326784,
+  "n_stations": 148,
+  "n_test_days": 92
+}

@@ -1,0 +1,28 @@
+{
+  "variant": "R4",
+  "best_baseline": "B2 station x hour-of-week mean",
+  "best_baseline_mae": 0.931242658816362,
+  "nb_mae": 1.0479894212188212,
+  "mae_reduction_vs_best_baseline": -0.12536663918601829,
+  "mae_rule_passed": false,
+  "cqr_cov80": 0.9666935957696827,
+  "coverage_rule_passed": false,
+  "demand_rule_passed": false,
+  "n_test_rows": 326784,
+  "n_stations": 148,
+  "n_test_days": 92
+}
+                         model      MAE  mean_poisson_deviance
+                  NB (primary) 1.047989               1.470513
+        B1 same hour last week 1.157104               3.778746
+B2 station x hour-of-week mean 0.931243               1.470443
+   B3 citywide profile x share 0.980611               1.604850
+                item  value
+           raw_cov80 0.9667
+           raw_cov95 0.9943
+           cqr_cov80 0.9667
+           cqr_cov95 0.9943
+raw_interval_score80 4.6740
+cqr_interval_score80 4.6740
+raw_interval_score95 7.7151
+cqr_interval_score95 7.7151

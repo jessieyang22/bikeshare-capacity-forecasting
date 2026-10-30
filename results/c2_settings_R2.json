@@ -1,0 +1,28 @@
+{
+  "variant": "R2",
+  "stations": 297,
+  "train_window": [
+    "2021-01-08 00:00",
+    "2024-12-31 23:00"
+  ],
+  "nb_alpha_train_moments": 0.8708357063827618,
+  "nb_poisson_mean_model": "PoissonRegressor(alpha=1e-8, sparse one-hot)",
+  "weather_used": false,
+  "interval_primary": "cqr",
+  "cqr_q80_on_validation": 0.0,
+  "cqr_q95_on_validation": 0.0,
+  "validation_window": [
+    "2025-01-01 00:00",
+    "2025-06-30 23:00"
+  ],
+  "test_window": [
+    "2025-07-01 00:00",
+    "2025-09-30 23:00"
+  ],
+  "test_window_locked": true,
+  "rules": {
+    "demand_mae_margin": "best baseline MAE minus model MAE must be >= 5% of best baseline MAE",
+    "demand_80_coverage": "CQR 80% interval coverage on test must be between 0.75 and 0.85",
+    "bootstrap": "2000 day-block resamples (weeks for R7)"
+  }
+}

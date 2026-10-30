@@ -1,0 +1,16 @@
+{
+  "stations_in_analysis": 297,
+  "stations_with_capacity": 291,
+  "stations_excluded": [
+    "13061",
+    "KA1503000041",
+    "TA1308000029",
+    "TA1309000063",
+    "15541",
+    "13294"
+  ],
+  "test_hours": 2208,
+  "test_days": 92,
+  "lambda_in_source": "training-period mean of ride ends by station and hour of week (baseline)",
+  "pass_rule_status": "NOT RUN: needs Phase B observed inventory (DESIGN.md 5.7 queueing rule)"
+}

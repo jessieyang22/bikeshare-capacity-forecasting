@@ -1,0 +1,3 @@
+variant=R4 stations used=148 train_hours=34892
+NB spread alpha (moments, train) = 1.30489
+fit done variant=R4 alpha=1.30489 cqr_q80=0.000 cqr_q95=0.000
