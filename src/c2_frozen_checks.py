@@ -145,7 +145,28 @@ def mean_checks(A, D):
     sub = D["test_sub"]
     rows.append(dict(window="train", quantity="observed starts (2021-01-08 to 2024-12-31)", mean=float(A["Ys"][H_tr][:, sub].mean())))
     rows.append(dict(window="train", quantity="observed ends (2021-01-08 to 2024-12-31)", mean=float(A["Ye"][H_tr][:, sub].mean())))
+    # July to September in the training years only (no test-window data used)
+    summer = H_tr[np.isin(c2.HOURS[H_tr].month.values, [7, 8, 9])]
+    s_starts = float(A["Ys"][summer][:, sub].mean())
+    s_ends = float(A["Ye"][summer][:, sub].mean())
+    rows.append(dict(window="train", quantity="observed starts, July to September 2021-2024", mean=s_starts))
+    rows.append(dict(window="train", quantity="observed ends, July to September 2021-2024", mean=s_ends))
     df = pd.DataFrame(rows)
+    # Decomposition of the C4 departure/arrival ratio (NB test forecast / training ends mean).
+    t_obs = float(D["test_y"].mean())
+    t_nb = float(D["test_mu_nb"].mean())
+    tr_ends = float(A["Ye"][H_tr][:, sub].mean())
+    ratio_rows = [
+        dict(window="decomposition", quantity="ratio: NB test forecast mean / training ends mean (all 297 stations; C4 reports 1.60 on the 291 with capacity)",
+             mean=t_nb / tr_ends),
+        dict(window="decomposition", quantity="factor 1 (season): July-Sept training starts / training ends mean",
+             mean=s_starts / tr_ends),
+        dict(window="decomposition", quantity="factor 2 (2025 level): test observed / July-Sept training starts",
+             mean=t_obs / s_starts),
+        dict(window="decomposition", quantity="factor 3 (NB over-prediction): test NB prediction / test observed",
+             mean=t_nb / t_obs),
+    ]
+    df = pd.concat([df, pd.DataFrame(ratio_rows)], ignore_index=True)
     df["ratio_to_observed"] = np.nan
     for which in ["val", "test"]:
         obs = df[(df.window == which) & (df.quantity == "observed starts")]["mean"].iloc[0]

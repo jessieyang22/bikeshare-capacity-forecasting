@@ -13,3 +13,9 @@ test,B2 station x hour-of-week mean,1.5734209307298228,0.7436346619126
 test,B3 citywide profile x share,1.5734209307298224,0.7436346619125997
 train,observed starts (2021-01-08 to 2024-12-31),1.574084109851621,
 train,observed ends (2021-01-08 to 2024-12-31),1.5636691922086856,
+train,"observed starts, July to September 2021-2024",2.5208157968574634,
+train,"observed ends, July to September 2021-2024",2.506104218513639,
+decomposition,ratio: NB test forecast mean / training ends mean (all 297 stations; C4 reports 1.60 on the 291 with capacity),1.602204087803176,
+decomposition,factor 1 (season): July-Sept training starts / training ends mean,1.6121157911263868,
+decomposition,factor 2 (2025 level): test observed / July-Sept training starts,0.839352110486389,
+decomposition,factor 3 (NB over-prediction): test NB prediction / test observed,1.1840701058413539,

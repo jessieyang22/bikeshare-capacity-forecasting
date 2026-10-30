@@ -179,7 +179,10 @@ Source: `results/c2_bootstrap_all_metrics_main.csv`, `results/c2_test_metrics_ma
   rides per station-hour. The primary model's average prediction is 2.505, which is 18% too high.
   On the validation window the same check gives 1.226 predicted against 1.083 observed (13% too high).
   The gradient-boosting model shows the same level error (2.474 on test, 17% high).
-  The cause of this level error was not tested in this study.
+  The forecast is almost exactly the July to September 2021 to 2024 average of starts (2.505
+  against 2.521, `results/c2_mean_checks_main.csv`). The July to September 2025 average was
+  2.116, 16% below the earlier summers. So the over-prediction comes from 2025 summer demand
+  being lower than the 2021 to 2024 summers. Why 2025 was lower was not tested here.
 - **B2 predicts too few rides on average, and still has the lower MAE.** B2 predicts an average
   of 1.573 rides on the test window, which is 26% below the test average. For count data with many
   zero-count hours, a lower prediction can score better on MAE, because the MAE is smallest
@@ -264,13 +267,22 @@ is the dock count from the 2026-10-29 station list.
   have a predicted chance above 0.5. The sensitivity to capacity is negligible (0.439 at
   current capacity, 0.437 with 20% more docks). These numbers reflect the mismatch between the
   two rates, not the stations. They must not be read as capacity findings.
-- **Cause of the mismatch (partly checked).** The arrival rate averages all months of 2021 to
-  2024. The departure rate is a forecast for July to September 2025. The observed starts average
-  2.116 in the test window and 1.574 over the training months (2021-01-08 to 2024-12-31), so the
-  summer 2025 level is about 34% above the all-season training average. The validation window
-  (January to June 2025) averages 1.083. Part of the gap is seasonal, and part is the NB
-  over-prediction of about 18% (section 5.3). Whether the rest is a change in 2025 demand or
-  further seasonality was not separated here.
+- **Cause of the mismatch (measured).** The departure rate is the NB forecast for July to
+  September 2025 (mean 2.505). The arrival rate is the average of ends over all months of
+  2021 to 2024 (1.564 over all 297 stations; C4 reports 1.567 over the test hours for the 291
+  stations with capacity). The ratio of the two on all 297 stations is 1.602 (C4 reports 1.60),
+  and it splits into three factors that multiply out exactly (`results/c2_mean_checks_main.csv`,
+  decomposition rows):
+  - season: July to September 2021 to 2024 starts divided by the all-months ends average: **1.612**
+    (the July to September average over those years is 2.521 starts per station-hour);
+  - 2025 level: observed July to September 2025 starts divided by the July to September 2021 to
+    2024 starts average: **0.839** (2.116 against 2.521);
+  - over-prediction: NB forecast divided by observed July to September 2025 starts: **1.184**.
+
+  So the arrival rate is an all-season average, which is too low for summer, and the 2025 summer
+  came in below earlier summers. The forecast sits close to the earlier summer average. The
+  largest single factor is the season, and the NB over-prediction is the second. The departure
+  and arrival rates therefore should not be compared as if they were the same season.
 - **The numbers that print as 1.57 are different values.** The B2 test-window average is
   1.5734, the training average of starts is 1.5741, the training average of ends is 1.5637, and
   the C4 arrival rate averages 1.5666 over the test hours (the ends, looked up by station and hour
@@ -352,8 +364,9 @@ is the dock count from the 2026-10-29 station list.
 - **Calendar handling.** Trip files give clock times with no time zone. The spring-forward
   hour is excluded and the fall-back hour is combined. A UTC-based treatment is not possible
   from these files.
-- **Level error.** The cause of the 13% to 18% over-prediction of the average in both windows was
-  not tested (section 5.3).
+- **Level error.** The NB average is 13% high on validation and 18% high on test. Section 5.3 gives
+  the measured reference (the earlier summers), but why 2025 demand was lower than earlier years
+  was not tested.
 
 ## 9. What did not work
 

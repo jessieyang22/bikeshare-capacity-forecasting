@@ -2,8 +2,8 @@
 
 Plain-English summary
 ---------------------
-Each station is treated as a holding area with a fixed number of spaces, C (its dock
-count from the live feed). Bikes leave at rate lambda_out (rides that start there) and come
+Each station is modelled with a fixed dock count, C (taken from the live feed), and the
+number of bikes at the station can be any whole number from 0 to C. Bikes leave at rate lambda_out (rides that start there) and come
 back at rate lambda_in (rides that end there). If both rates are held constant for an hour,
 the chance of each number of bikes at the station settles to a fixed pattern. Its ratio
 between neighbouring numbers is rho = lambda_in / lambda_out. The chance of being empty is
