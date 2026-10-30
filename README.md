@@ -604,7 +604,7 @@ python3 src/c1_pipeline.py                    # crosswalk, monthly counts, ID ch
 python3 src/c1_crosswalk_gap.py               # July to September 2025 starts under the name and ID rules (check)
 python3 src/station_map.py                    # GBFS match and hand-check flags (results/station_map_300.csv)
 python3 src/c2_demand.py build                # station-hour arrays
-python3 src/c2_demand.py fit --variant main   # fit and freeze validation settings (about 4 minutes on the 2026-10-30 re-run)
+python3 src/c2_demand.py fit --variant main   # fit and freeze validation settings (about 3.5 minutes on the 2026-10-30 re-run; peak memory footprint 6.8 GB)
 python3 src/c2_demand.py score --variant main # test window (run once; this rewrites the frozen test files)
 python3 src/c2_frozen_checks.py               # bootstrap for every metric, mean checks, reliability (no refit)
 python3 src/c2_demand.py fit --variant R1     # robustness refits (R2, R3, R4 likewise)
@@ -619,7 +619,7 @@ Rscript figures/R/fig_c2_reliability.R        # reliability figure
 **Memory and time.** The original run was on an 8 GB machine, and its arrays and fit were written
 between 00:56 and 01:25 on 2026-10-30, under load from other jobs. A fresh clone re-run on 2026-10-30
 (steps above, run in order, with the raw files copied in and checked against their manifests) took
-about 4 minutes for `fit --variant main`, peak resident memory about 1.6 GB. Its predictions file
+about 3.5 minutes (206 s) for `fit --variant main`. From macOS `/usr/bin/time -l`, the maximum resident set size was 1.6 GB and the peak memory footprint was 6.8 GB. The footprint is the figure to plan for, because it includes compressed and swapped pages. Its predictions file
 (`data/interim/c2_preds_main.npz`, gitignored) is byte-identical to the original, with sha256
 `db3f0b005fc1b8588e8a88a6f3addeea4d8448fafd3708aef4466b439d0b87f7` as listed in
 `results/c2_posthoc_provenance.csv`. The rest of the chain also reproduced byte for byte: `score`, the frozen
