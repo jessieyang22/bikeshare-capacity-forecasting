@@ -1,12 +1,6 @@
 # Divvy bike-share demand and capacity forecasting (Phase A results)
 
-**Read this first.** The repository name says "themepark-wait-time-forecasting", but the
-data is **Chicago Divvy bike-share trips, not theme-park waits**. The theme-park sources
-checked were not usable for a public study (see DESIGN.md section 0: no public history, and
-the terms do not allow a public repository to hold the recorded data). The bike-share
-system was chosen as the closest public stand-in. The name should be changed before the
-repo is published (for example to `bikeshare-capacity-forecasting`). That decision is
-Jessie's. Nothing below says anything about theme parks.
+**Read this first.** This repository was planned as a theme-park wait-time study, but the data is **Chicago Divvy bike-share trips, not theme-park waits**. The theme-park sources checked were not usable for a public study (see DESIGN.md section 0: no public history, and the terms do not allow a public repository to hold the recorded data). The bike-share system was chosen as the closest public stand-in: a smaller operator whose operational data is public. Nothing below says anything about theme parks.
 
 **What is and is not finished.** Phase A is complete: the demand forecast was scored once on
 the locked test window, and the rules failed. Phase B (live station-status polling, which
@@ -92,8 +86,12 @@ Design, data access checks and every change to the protocol are in `DESIGN.md`.
 Checksums, retrieval times and the licence notes are in `data/README_data.md`.
 
 Licence and attribution: Divvy data is used under the Divvy Data License Agreement as source
-material for a non-commercial analysis. **The licence terms were not re-read for this version
-of the repository; this is an open item (section 12).** Weather data is from Open-Meteo, CC BY 4.0
+material for a non-commercial analysis. The licence was re-read on 2026-10-31
+(https://divvybikes.com/data-license-agreement). It allows using the data "for any lawful purpose" and including it as source
+material in analyses, reports or studies published for non-commercial purposes. It prohibits publishing or distributing the data as a
+stand-alone dataset, using the DIVVY trademark without permission, implying endorsement, and linking the data to named riders. It has no
+attribution requirement. It does not say whether derived tables and charts count as redistribution beyond the publication allowance, so this repository
+commits only summary tables and figures and none of the raw trip files. This project is not affiliated with or endorsed by Divvy or Bikeshare. Weather data is from Open-Meteo, CC BY 4.0
 (https://open-meteo.com). Raw files are not committed because the Divvy licence does not
 allow redistributing the data as a dataset.
 
@@ -659,12 +657,11 @@ downloads, and the GBFS station list in `src/station_set.py`.
 
 **Open items for Jessie (not changed in this pass):**
 
-1. **Repository name.** The name does not match the data. The rename is her decision.
+1. **Repository name.** Renamed to `bikeshare-capacity-forecasting` before publishing (2026-10-31).
 2. **Spring-forward lag defect.** Fixing it changes the lag feature, so the main model and R1 to R4 need a
    refit and a logged amendment to DESIGN.md. The effect is small. Not done.
-3. **Divvy licence and ThemeParks.wiki statements.** Not re-checked against the live terms.
-4. **Commit attribution.** Earlier commits carry `Co-Authored-By: Claude Haiku 5.5`. The project rule given
-   for this review says Sonnet 5.5. Decide before the next commit.
+3. **Divvy licence** re-checked 2026-10-31 (see section 2). **ThemeParks.wiki statements** in DESIGN.md were not re-checked against the live terms.
+4. **Commit attribution.** Earlier commits carry a `Co-Authored-By: Claude Haiku 5.5` line; later commits use Sonnet 5.5.
 5. **Crosswalk count difference.** Closed for the name rule: it matches the frozen arrays exactly. The ID rule
    captures more July to September 2025 starts (section 2) and was not used. Whether the 28,833 ID-only starts
    are real rides at the same stations was not checked.
