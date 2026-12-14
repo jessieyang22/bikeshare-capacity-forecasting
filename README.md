@@ -3,9 +3,10 @@
 **Read this first.** This repository was planned as a theme-park wait-time study, but the data is **Chicago Divvy bike-share trips, not theme-park waits**. The theme-park sources checked were not usable for a public study (see DESIGN.md section 0: no public history, and the terms do not allow a public repository to hold the recorded data). The bike-share system was chosen as the closest public stand-in: a smaller operator whose operational data is public. Nothing below says anything about theme parks.
 
 **What is and is not finished.** Phase A is complete: the demand forecast was scored once on
-the locked test window, and the rules failed. Phase B (live station-status polling, which
-starts on 2026-11-02) has not started and has no data. So the questions about empty and full
-stations are not answered by observed data yet. See section 12.
+the locked test window, and the rules failed. Phase B (live station-status polling) was
+pre-registered to start on 2026-11-02 but started on 2026-12-14, so its 13-week window moved to
+2026-12-14 to 2027-03-14 (DESIGN.md section 12). It has only days of data so far. So the questions
+about empty and full stations are not answered by observed data yet. See section 12.
 
 Design, data access checks and every change to the protocol are in `DESIGN.md`. Each
 deviation from the design is dated in its section 12.
@@ -67,8 +68,9 @@ Design, data access checks and every change to the protocol are in `DESIGN.md`.
 
 - Question 1 is answered for the locked test window (2025-07-01 to 2025-09-30). **The
   demand rule fails, and the interval rule fails.** The details are in section 5.
-- Question 2 is **not run**. It needs live inventory snapshots, which start to be collected
-  on 2026-11-02 (DESIGN.md 5.3). No snapshots exist yet.
+- Question 2 is **not run**. It needs live inventory snapshots. Collection started on
+  2026-12-14, six weeks after the pre-registered 2026-11-02 start, and runs to 2027-03-14
+  (DESIGN.md 5.3 and section 12). The test window (2027-02-15 to 2027-03-14) has not begun.
 - Question 3 is run only in a limited, model-based form (section 6). It cannot be checked against
   observed outcomes yet.
 - Question 4 is **not run** in the observed form. Only a model-based count exists (section 6),
@@ -468,7 +470,7 @@ departure forecast against that floor. It is not a finding about where capacity 
 | Event model, calibration error below 0.05 (Phase B) | not available | **Not run** |
 | Queueing model, Spearman above 0.3 and ratio 0.5 to 2.0 (Phase B) | not available | **Not run** |
 | Failure criterion 1: data cannot be read on the run date | trip files, weather and station list all read | no failure |
-| Failure criterion 2: Phase B snapshots below 80% | no snapshots yet | **Not run**, not yet a failure. Collection starts 2026-11-02 |
+| Failure criterion 2: Phase B snapshots below 80% | collection started 2026-12-14; daily counts in `results/phaseb_poll_coverage.csv` | **Not run**, not yet a failure. Test window 2027-02-15 to 2027-03-14 |
 | Failure criterion 3: demand model fails its rule | 1.485 vs 1.330; coverage 0.968 | **Triggered** |
 | Failure criterion 4: event model fails its rule | not run | not applicable yet |
 | Failure criterion 5: queueing model fails its rule | not run | not applicable yet |
@@ -505,11 +507,11 @@ departure forecast against that floor. It is not a finding about where capacity 
 
 - **Operator.** This is a bike-share system. It says nothing about theme-park waits, and the
   repository name should be changed.
-- **Phase B has not started.** No live inventory data exists. Empty and full stations are
-  therefore unmeasured. Question 2 and the queueing pass rule are not answered.
+- **Phase B started late and has little data.** Collection started on 2026-12-14, not 2026-11-02.
+  Empty and full stations are therefore unmeasured so far. Question 2 and the queueing pass rule are not answered.
 - **The one-day requirement is not yet met.** Phase A's commits span about 70 minutes on 2026-10-30
   (01:26 to 02:35, local time). The requirement that the work could not be built in one day rests on
-  Phase B, which has not started. Phase A alone does not show it.
+  Phase B, which started on 2026-12-14 and needs 13 weeks. Phase A alone does not show it.
 - **Look-ahead.** Each forecast is a one-week-ahead setting with observed same-hour weather. A live
   forecast would not know the same-hour temperature, precipitation or wind in advance, and it would
   need a weather forecast instead. This favours the demand model, so the failure stands, but the
@@ -649,7 +651,7 @@ downloads, and the GBFS station list in `src/station_set.py`.
 |---|---|
 | C1 data pipeline and crosswalk | done |
 | C2 demand (Phase A) | done; locked test window scored once; rules fail; bootstrap for all metrics, validation table, reliability, paired comparisons and diagnostics added from frozen predictions |
-| C3 event models (Phase B) | not started; collection starts 2026-11-02 |
+| C3 event models (Phase B) | not started; collection started 2026-12-14 (pre-registered 2026-11-02), window to 2027-03-14 |
 | C4 queueing | rebuilt after a second look (July to September arrival rate, crosswalk capacity); model-based only; pass rule not run |
 | C5 robustness R1 to R8 | run (R5 not applicable to this window); R3 did not converge; R8 is post hoc |
 | C6 truck workload | model-based counts only; observed comparison not run |
@@ -668,4 +670,6 @@ downloads, and the GBFS station list in `src/station_set.py`.
 6. **24 hand checks.** The station-map flags have not been checked by hand against the live feed.
 7. **Capacity method for 16 stations.** The two capacity matches disagree; the primary uses the crosswalk ID.
    A hand check would settle it.
-8. **Phase B.** Start collection on 2026-11-02 and run C3 and the observed parts of C4 and C6.
+8. **Phase B.** Collection started on 2026-12-14, six weeks late (DESIGN.md section 12). Keep the poller
+   running to 2027-03-14 23:59 and check `results/phaseb_poll_coverage.csv`, then run C3 and the observed
+   parts of C4 and C6.

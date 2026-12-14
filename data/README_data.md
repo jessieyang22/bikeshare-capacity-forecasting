@@ -11,7 +11,7 @@ can be rebuilt by the scripts in `data/` and `src/`. Checksums below are from th
 | `data/raw/divvy/YYYYMM-divvy-tripdata.zip` (58 files, 202101 to 202510) | Divvy monthly trip history. One row per ride: start and end time, station names and IDs, coordinates, bike type, member or casual. | 2026-10-30 | Per-file SHA-256 and server `Last-Modified` in `data/raw/divvy/manifest.csv`. Total about 990 MB. | `data/download_divvy_trips.py` |
 | `data/raw/weather/open_meteo_chicago_hourly_2021-01-01_2026-09-30.json` | Hourly temperature (2 m), precipitation and 10 m wind speed for 41.86 N, 87.65 W (Chicago), in GMT. 50,376 hours. | 2026-10-30 03:20 UTC | SHA-256 `48e224911b980b4ea658ed106c46bbd6bedf6c5824e0179573a2015b83c947ec`, 1,688,511 bytes. See `data/raw/weather/manifest.csv`. | `data/download_weather.py` |
 | `data/raw/gbfs/station_information_2026-10-29.json` | Divvy station list (names, coordinates, dock capacity) from the public GBFS feed. | 2026-10-29 | SHA-256 `73be4d36e750283501fcdb5f89c7d174a4d10dfa95ffbb8176a8c8ab2bf4e29a`, 1,133,413 bytes. | `src/station_set.py` |
-| `data/raw/gbfs/` (station status polls) | Not yet collected. Polling for Phase B starts 2026-11-02 (DESIGN.md 5.3). | - | - | `data/download_gbfs_snapshots.py` (not run) |
+| `data/raw/gbfs/YYYY-MM-DD_station_status.csv.gz`, `..._station_status_first.json.gz`, `..._station_information.csv.gz`, `..._station_information.json.gz`, `poll_log.csv` | Phase B station status, one block of rows per 5-minute poll, appended to one file per Chicago day. The first full status response of each day and the daily station information are also kept as raw JSON. | From 2026-12-14 15:33 CST (pre-registered start 2026-11-02 was missed, see DESIGN.md section 12) | Daily coverage in `results/phaseb_poll_coverage.csv` (committed). | `data/download_gbfs_snapshots.py`, run every 300 seconds by launchd through `data/run_gbfs_poll.sh` |
 
 Divvy data licence: Divvy Data License Agreement (divvybikes.com/data-license-agreement).
 Use as source material for a non-commercial analysis is allowed. Redistribution of the
@@ -36,7 +36,7 @@ See `results/` and the README. Every committed CSV or JSON is under 5 MB.
 
 - Each download script saves the SHA-256 and the server's `Last-Modified` value next to the file.
 - `download_divvy_trips.py` keeps a file if its size matches the previous download, and records "kept (same size)" in the manifest.
-- The GBFS status poller (not yet running) writes a line to `data/raw/gbfs/poll_log.csv` for every poll, including failed polls.
+- The GBFS status poller writes a line to `data/raw/gbfs/poll_log.csv` for every poll, including failed polls.
 - Re-running `download_weather.py` overwrites the saved weather file. On 2026-10-30 a re-run returned the same
   hourly values as the pinned file, but a different byte count and hash (1,688,512 bytes), because the API adds a
   `generationtime_ms` field. The pinned file in the table above (1,688,511 bytes) is the reference.
